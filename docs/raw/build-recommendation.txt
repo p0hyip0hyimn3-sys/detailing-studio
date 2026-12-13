@@ -1,0 +1,67 @@
+﻿node.exe : astryx: answered by CLI 0.7.23 with Core 0.7.23, outside a project
+At C:\Users\dothi\AppData\Roaming\npm\astryx.ps1:24 char:5
++     & "node$exe"  "$basedir/node_modules/@astryxdesign/cli/clients/cl ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (astryx: answere...tside a project:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Build kit for "car detailing studio landing page with booking, services and gallery"
+
+Start from the TEMPLATE and build its parts with COMPONENTS. A BLOCK EXAMPLE shows how a part is built.
+Changing a page you already have? Keep it, and add components; read a block example when it helps.
+
+TEMPLATE
+The closest template; none is exactly this page. Scaffold it, then replace its content. Keep its layout and spacing.
+
+name:        library
+package:     @astryxdesign/core
+description: Searchable, browsable card grid with category toggle buttons and a no-results message: uniform tiles organized by topic, narrowing in place, with no detail surface behind them.
+command:     astryx template library --type page <path>
+
+Missing dependencies: @heroicons/react. Install them in the project that uses this page.
+
+OTHER TEMPLATES
+If the layout is wrong, scaffold one of these instead. All page templates: astryx template --list --type page
+
+name:        centered-hero
+package:     @astryxdesign/core
+description: Symmetrical centered stack (headline, short blurb, paired call-to-action buttons) resting on one wide, rounded 16:9 picture (at most 1200px), with nothing on either flank competing.
+command:     astryx template centered-hero --type page <path>
+
+name:        detail-page
+package:     @astryxdesign/core
+description: Single-record detail in two columns: a summary header with status and actions, a repeating line-item list, a totals block that sums it, a chronological activity timeline below them, and a rail of notes, customer and fraud details.
+command:     astryx template detail-page --type page <path>
+
+BLOCK EXAMPLES
+Examples of parts like yours, for reference only (top 3 of 5; --verbose for all). Read one: astryx template <name>
+
+name:        GridGalleryExample
+package:     @astryxdesign/core
+description: Card gallery with responsive columns that maintain consistent widths
+
+name:        LightboxGallery
+package:     @astryxdesign/core
+description: A thumbnail grid that opens a fullscreen gallery.
+
+name:        AspectRatioImageGallery
+package:     @astryxdesign/core
+description: Grid of images with consistent 4:3 aspect ratios.
+
+COMPONENTS
+For the parts you build in the template (top 3 of 6; --verbose for all). Read one: astryx component <name>
+
+name:        Carousel
+package:     @astryxdesign/core
+description: Carousel scrolls a row of items horizontally when they overflow the available width.
+
+name:        Lightbox
+package:     @astryxdesign/core
+description: A fullscreen overlay for viewing images and videos at full resolution.
+
+name:        useLightbox
+package:     @astryxdesign/core
+description: State management and accessible trigger wiring for Lightbox.
+
+frame:      AppShell, TopNav, SideNav, Layout
+foundation: VStack, HStack, Grid, StackItem, Card, Section, Text, Heading, Button, Icon, Badge, Divider

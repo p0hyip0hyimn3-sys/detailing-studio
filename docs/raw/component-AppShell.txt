@@ -1,0 +1,30 @@
+﻿package: @astryxdesign/core
+
+# AppShell
+
+AppShell is the page shell for an application. It provides slots for top navigation, side navigation, banners, and main content. Use it as the root wrapper for every page. It handles responsive mobile navigation and skip-to-content automatically. Configure side nav collapse on SideNav with its collapsible prop.
+
+**Import:** `import { AppShell } from '@astryxdesign/core/AppShell';`
+
+## Usage
+
+```tsx
+<AppShell>...</AppShell>
+```
+
+## Props
+
+- `children`: `ReactNode` **(required)** - Main content area, rendered in the main landmark: a div with role="main", not a <main> element.
+- `contentPadding`: `0 | 0.5 | 1 | 1.5 | 2 | 3 | 4 | 5 | 6 | 8 | 10` = `0` - Padding for the main content area.
+- `topNav`: `ReactNode` - Top navigation slot, typically TopNav.
+- `sideNav`: `ReactNode` - Side navigation slot, typically SideNav.
+- `mobileNav`: `ReactNode` - Mobile navigation configuration.
+- `banner`: `ReactNode` - Banner slot for system-wide announcements, placed above the topNav.
+- `height`: `'fill' | 'auto'` = `'fill'` - Height behavior: 'fill' makes the shell fill the viewport (100dvh) with independent scroll containers; 'auto' lets the shell grow with content and uses sticky positioning for nav.
+- `variant`: `'wash' | 'surface' | 'section' | 'elevated'` = `'elevated'` - Navigation background style controlling how nav areas contrast with content.
+- `xstyle`: `StyleXStyles` - StyleX styles for layout customization (margins, positioning, sizing).
+
+Each prop's whole description: `pnpm dlx @astryxdesign/cli@0.7.23 component AppShell --props`
+
+Full output, with anatomy, best practices, examples and theming (classes, data attributes, CSS variables): `pnpm dlx @astryxdesign/cli@0.7.23 component AppShell --detail full`
+

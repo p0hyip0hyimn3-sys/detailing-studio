@@ -1,0 +1,45 @@
+﻿node.exe : astryx: answered by CLI 0.7.23 with Core 0.7.23, outside a project
+At C:\Users\dothi\AppData\Roaming\npm\astryx.ps1:24 char:5
++     & "node$exe"  "$basedir/node_modules/@astryxdesign/cli/clients/cl ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (astryx: answere...tside a project:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+package: @astryxdesign/core
+
+# BottomSheet
+
+A mobile touch surface for filters, actions, forms, and detail views that should rise from the bottom of the viewport. For a multi-step flow, give each step its own sheet and one state value that names the open step (see Replacing a sheet); open a second sheet over the first when a step should stay visible beneath it.
+
+**Import:** `import { BottomSheet } from '@astryxdesign/core/BottomSheet';`
+
+## Usage
+
+```tsx
+const [isOpen, setIsOpen] = useState(false);
+<BottomSheet
+  isOpen={isOpen}
+  onOpenChange={setIsOpen}
+  label="Filters">
+  <FilterControls />
+</BottomSheet>
+```
+
+## Props
+
+- `isOpen`: `boolean` - Whether a standalone sheet is open.
+- `onOpenChange`: `(isOpen: boolean) => void` - For a standalone sheet, called when it requests an open-state change.
+- `finalFocusRef`: `RefObject<HTMLElement | null>` - Optional explicit focus-return target for a standalone sheet.
+- `purpose`: `'required' | 'form' | 'info'` = `'info'` - Controls implicit dismissal behavior, matching Dialog.
+- `sheetId`: `string` - Deprecated with BottomSheetSwitcher: give each step its own standalone sheet with isOpen instead.
+- `label`: `string` **(required)** - Accessible label for the sheet.
+- `children`: `ReactNode` **(required)** - Sheet content in a scrollable area.
+- `padding`: `0 | 0.5 | 1 | 1.5 | 2 | 3 | 4 | 5 | 6 | 8 | 10` - Internal padding of the sheet content using the spacing scale, matching Dialog.
+- `height`: `'hug' | 'capped' | 'tall' | number | string` = `'capped'` - How tall the sheet is.
+- `snapPoints`: `ReadonlyArray<number | string>` - Extra heights the sheet can rest at when dragged; its own height is always the tallest stop, and omitting this gives a sheet that only opens and closes.
+- `hasScrim`: `boolean` = `true` - For a standalone BottomSheet, whether to render a scrim, the semi-transparent overlay that covers and blocks the background.
+
+Each prop's whole description: `astryx component BottomSheet --props`
+
+Full output, with anatomy, best practices, examples and theming (classes, data attributes, CSS variables): `astryx component BottomSheet --detail full`
+

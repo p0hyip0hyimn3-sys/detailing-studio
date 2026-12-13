@@ -1,0 +1,165 @@
+﻿node.exe : astryx: answered by CLI 0.7.23 with Core 0.7.23, outside a project
+At C:\Users\dothi\AppData\Roaming\npm\astryx.ps1:24 char:5
++     & "node$exe"  "$basedir/node_modules/@astryxdesign/cli/clients/cl ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (astryx: answere...tside a project:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Results for "booking form date time selector" (20 of 313)
+
+name:        DateTimeInput
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/DateTimeInput
+description: DateTimeInput combines date and time selection in one field.
+command:     astryx component DateTimeInput
+
+name:        Timestamp
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Timestamp
+description: Timestamp formats a date or time value into human-readable text.
+command:     astryx component Timestamp
+
+name:        Selector
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Selector
+description: A dropdown selector for choosing a single value from a list of options.
+command:     astryx component Selector
+
+name:        ComplexSelectorDeadlinePicker
+domain:      template
+package:     @astryxdesign/core
+displayName: ComplexSelector - Deadline Picker
+kind:        block
+description: A multi-step deadline field: pick a preset like Today or Next week, or switch to a custom date and time before applying.
+command:     astryx template ComplexSelectorDeadlinePicker --type block
+
+name:        TimeInput
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/TimeInput
+description: TimeInput uses a browser/OS time picker on coarse pointers by default and Astryx's typed field on fine pointers.
+command:     astryx component TimeInput
+
+name:        form-wizard
+domain:      template
+package:     @astryxdesign/core
+displayName: Form Wizard
+kind:        page
+description: Linear multi-step form that moves through one panel at a time, with a horizontal progress track pinned above rather than running down a rail, so every step keeps the full content width for its fields.
+command:     astryx template form-wizard --type page
+
+name:        BottomSheet
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/BottomSheet
+description: A mobile touch surface for filters, actions, forms, and detail views that should rise from the bottom of the viewport.
+command:     astryx component BottomSheet
+
+name:        checkout-wizard
+domain:      template
+package:     @astryxdesign/core
+displayName: Checkout Wizard
+kind:        page
+description: Multi-step checkout, cart, order, and payment wizard with a running summary that recalculates as answers change.
+command:     astryx template checkout-wizard --type page
+
+name:        contact-form
+domain:      template
+package:     @astryxdesign/core
+displayName: Contact Form
+kind:        page
+description: Flat single-column form mixing control types (text, pill toggles, dropdowns, long free-text) landing on one full-width submit.
+command:     astryx template contact-form --type page
+
+name:        form-two-column
+domain:      template
+package:     @astryxdesign/core
+displayName: Two-column Form
+kind:        page
+description: Form split into two columns: a heading, blurb and illustration on one flank beside the form card on the other, stacked on narrow screens.
+command:     astryx template form-two-column --type page
+
+name:        form-wizard-dialog
+domain:      template
+package:     @astryxdesign/core
+displayName: Dialog Wizard
+kind:        page
+description: Step through a short flow in a dialog, overlay, or popup launched from the page underneath, which stays where it was.
+command:     astryx template form-wizard-dialog --type page
+
+name:        form-wizard-inline
+domain:      template
+package:     @astryxdesign/core
+displayName: Inline Wizard
+kind:        page
+description: Accordion wizard stacking every step in one column: the active step expands in place while finished ones collapse to a single line carrying their result and a way back in.
+command:     astryx template form-wizard-inline --type page
+
+name:        form-wizard-vertical
+domain:      template
+package:     @astryxdesign/core
+displayName: Vertical Wizard
+kind:        page
+description: Multi-step wizard with the steps in a fixed left rail that stays visible while the form scrolls, plus a side panel whose guidance follows the focused field.
+command:     astryx template form-wizard-vertical --type page
+
+name:        FormLayoutHorizontalLabels
+domain:      template
+package:     @astryxdesign/core
+displayName: FormLayout - Settings Form
+kind:        block
+description: Settings form with labels placed beside their inputs
+command:     astryx template FormLayoutHorizontalLabels --type block
+
+name:        FormLayoutMixedControls
+domain:      template
+package:     @astryxdesign/core
+displayName: FormLayout - Mixed Controls
+kind:        block
+description: Form with different control types: text input, selector, and checkboxes
+command:     astryx template FormLayoutMixedControls --type block
+
+name:        payment-form
+domain:      template
+package:     @astryxdesign/core
+displayName: Checkout Form
+kind:        page
+description: Long sectioned form running beside a summary that stays visible while the fields scroll and recalculates as they change, ending on a terminal confirm of the total.
+command:     astryx template payment-form --type page
+
+name:        SelectorOptionDescriptions
+domain:      template
+package:     @astryxdesign/core
+displayName: Selector - Option descriptions
+kind:        block
+description: Options carry a description, so the dropdown draws a two-line row.
+command:     astryx template SelectorOptionDescriptions --type block
+
+name:        ToolbarTableFilter
+domain:      template
+package:     @astryxdesign/core
+displayName: Toolbar - Table Filter
+kind:        block
+description: Filter bar above a table: a search box leads the row, each field beside it is a closed trigger that doubles as its own filter chip - the bare field name unset, the whole clause once set - and the clauses fold from the end into a count as the row narrows, followed by a live result count, a clear all, and a column picker.
+command:     astryx template ToolbarTableFilter --type block
+
+name:        ComplexSelector
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/ComplexSelector
+description: Use ComplexSelector when a selection needs richer custom content than a Selector option row.
+command:     astryx component ComplexSelector
+
+name:        cli/component-lookups
+section:     selectors
+domain:      doc
+package:     @astryxdesign/cli
+title:       Astryx CLI ΓÇ║ Component lookups ΓÇ║ Selector forms
+description: A selector is an exact component identity, not free-text search.
+command:     astryx docs cli/component-lookups selectors
+parent:      astryx docs cli/component-lookups --index
+
+More in packages you could add: astryx discover 'booking form date time selector'

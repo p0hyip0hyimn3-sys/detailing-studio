@@ -1,0 +1,87 @@
+{
+  "slug": "vibestudio",
+  "name": "Vibe Studio",
+  "tagline": "Детейлинг, который видно",
+  "description": "Тонировка, полировка и оклейка плёнкой. Работаем без выходных с 10:00 до 22:00, запись онлайн за минуту.",
+  "heroImagePath": "/photos/hero.webp",
+  "accentColor": "#4690FF",
+  "contacts": {
+    "phone": "+7 (900) 000-00-00",
+    "address": "улица Пушкина, 77",
+    "timezone": "Europe/Moscow"
+  },
+  "services": [
+    {
+      "id": "tonirovka",
+      "name": "Тонировка",
+      "description": "Тонировка стёкол плёнкой с гарантией на материал и работу.",
+      "priceRub": 2000,
+      "durationMinutes": 60,
+      "prepBufferMinutes": 15,
+      "isActive": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "polirovka",
+      "name": "Полировка",
+      "description": "Полировка кузова: убираем мелкие царапины и возвращаем глубину цвета.",
+      "priceRub": 5000,
+      "durationMinutes": 180,
+      "prepBufferMinutes": 30,
+      "isActive": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "plenka",
+      "name": "Нанесение плёнки",
+      "description": "Оклейка кузова защитной или цветной плёнкой.",
+      "priceRub": 10000,
+      "durationMinutes": 240,
+      "prepBufferMinutes": 30,
+      "isActive": true,
+      "sortOrder": 3
+    }
+  ],
+  "bays": [
+    { "id": "bay-1", "name": "Бокс 1", "sortOrder": 1, "isActive": true },
+    { "id": "bay-2", "name": "Бокс 2", "sortOrder": 2, "isActive": true }
+  ],
+  "businessHours": [
+    { "weekday": 1, "opensAt": "10:00", "closesAt": "22:00", "isClosed": false },
+    { "weekday": 2, "opensAt": "10:00", "closesAt": "22:00", "isClosed": false },
+    { "weekday": 3, "opensAt": "10:00", "closesAt": "22:00", "isClosed": false },
+    { "weekday": 4, "opensAt": "10:00", "closesAt": "22:00", "isClosed": false },
+    { "weekday": 5, "opensAt": "10:00", "closesAt": "22:00", "isClosed": false },
+    { "weekday": 6, "opensAt": "10:00", "closesAt": "22:00", "isClosed": false },
+    { "weekday": 7, "opensAt": "10:00", "closesAt": "22:00", "isClosed": false }
+  ],
+  "closures": [],
+  "works": [
+    { "id": "work-1", "imagePath": "/photos/work-1.webp", "caption": "Полировка кузова", "sortOrder": 1 },
+    { "id": "work-2", "imagePath": "/photos/work-2.webp", "caption": "Тонировка стёкол", "sortOrder": 2 },
+    { "id": "work-3", "imagePath": "/photos/work-3.webp", "caption": "Оклейка защитной плёнкой", "sortOrder": 3 },
+    { "id": "work-4", "imagePath": "/photos/work-4.webp", "caption": "Подготовка к полировке", "sortOrder": 4 }
+  ],
+  "infoCards": [
+    {
+      "id": "care",
+      "title": "Своя химия",
+      "body": "Работаем на профессиональной химии и не экономим на материалах.",
+      "sortOrder": 1
+    },
+    {
+      "id": "time",
+      "title": "Без выходных",
+      "body": "Открыты каждый день с 10:00 до 22:00 — можно заехать после работы.",
+      "sortOrder": 2
+    },
+    {
+      "id": "warranty",
+      "title": "Гарантия",
+      "body": "На работу и материалы даём гарантию, замечания устраняем бесплатно.",
+      "sortOrder": 3
+    }
+  ],
+  "cancelPolicyHours": 24,
+  "isPublished": false
+}

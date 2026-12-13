@@ -1,0 +1,3165 @@
+﻿node.exe : astryx: answered by CLI 0.7.23 with Core 0.7.23, outside a project
+At C:\Users\dothi\AppData\Roaming\npm\astryx.ps1:24 char:5
++     & "node$exe"  "$basedir/node_modules/@astryxdesign/cli/clients/cl ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (astryx: answere...tside a project:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Page Templates
+
+id:          ai-chat
+name:        AI Chat Conversation
+description: Transcript of alternating turns carrying mixed rich content inline (markdown, code blocks, collapsible tool-call output) beside a resizable artifact panel that holds generated output while the stream keeps scrolling.
+
+id:          ai-chat-landing
+name:        AI Chat Landing
+description: Zero-state entry surface centered on a single composer with suggestion chips instead of history, sized for the moment before any content exists.
+
+id:          dashboard
+name:        Analytics Dashboard
+description: Three-band analytics: an active-users chart and a row of headline tiles with sparklines, then demographic bars, then top-pages and top-events tables.
+
+id:          login
+name:        Basic Login
+description: Minimal centered credential form on a plain ground: two fields and a submit, nothing competing for attention.
+
+id:          blank
+name:        Blank
+description: Bare scaffold: one heading slot, one empty content region, no navigation and no chrome.
+
+id:          canvas-editor
+name:        Canvas Editor
+description: Layered artboard workspace: document tabs over a layer rail, a fixed-size frame you zoom on a muted backdrop, and an inspector of position, type, and filter fields that retargets to the selected layer.
+
+id:          library
+name:        Card Grid
+description: Searchable, browsable card grid with category toggle buttons and a no-results message: uniform tiles organized by topic, narrowing in place, with no detail surface behind them.
+
+id:          centered-hero
+name:        Centered Hero
+description: Symmetrical centered stack (headline, short blurb, paired call-to-action buttons) resting on one wide, rounded 16:9 picture (at most 1200px), with nothing on either flank competing.
+
+id:          payment-form
+name:        Checkout Form
+description: Long sectioned form running beside a summary that stays visible while the fields scroll and recalculates as they change, ending on a terminal confirm of the total.
+
+id:          checkout-wizard
+name:        Checkout Wizard
+description: Multi-step checkout, cart, order, and payment wizard with a running summary that recalculates as answers change.
+
+id:          classic-gallery
+name:        Classic Gallery
+description: Uniform grid of equal-ratio media tiles under a centered intro, with filter tabs that narrow the set in place.
+
+id:          table-collapsible
+name:        Collapsible Table
+description: Several tables on one page, each in a collapsible card with its own columns - for groups that do not share a schema, where one table would stand full of empty cells.
+
+id:          table-comparison
+name:        Comparison Table
+description: Transposed matrix that puts candidates in the columns and criteria in grouped rows, with a pinned label column that survives horizontal scroll, columns you can swap or add, and best-in-row marks you can toggle.
+
+id:          contact-form
+name:        Contact Form
+description: Flat single-column form mixing control types (text, pill toggles, dropdowns, long free-text) landing on one full-width submit.
+
+id:          course-detail
+name:        Course Detail
+description: Long-form sales page for a single offering, in two columns - read the pitch, then enroll from a sticky rail.
+
+id:          dashboard-comparison
+name:        Data Dashboard
+description: Comparison-heavy analytics behind a persistent filter bar: tiles that each carry an inline sparkline and several period-over-period deltas, then segmented breakdowns underneath.
+
+id:          form-wizard-dialog
+name:        Dialog Wizard
+description: Step through a short flow in a dialog, overlay, or popup launched from the page underneath, which stays where it was.
+
+id:          documentation
+name:        Documentation Catalog
+description: Reference landing that is pure wayfinding: a banner above a grid of category cards linking into sections, with no article content on the surface itself.
+
+id:          documentation-design
+name:        Documentation Design
+description: Reference article alternating prose with live rendered examples: an interactive preview, a property table, paired do and don't comparisons, and copyable code blocks.
+
+id:          documentation-technical
+name:        Documentation Technical
+description: Reference article ordered as sequential numbered steps with code at each stage, plus callout cards for prerequisites and onward links.
+
+id:          dashboard-scorecard
+name:        Executive Summary Dashboard
+description: Report-shaped analytics with a prose rail beside the charts: a scorecard of headline numbers with period deltas and status coloring, goal-attainment bars, a trend grid, and a written commentary column that folds beneath the content when narrow.
+
+id:          file-explorer
+name:        File Explorer
+description: Hierarchical browser that drills through nested levels as adjacent columns rather than replacing the list each time, with back navigation and a metadata pane for the selected file.
+
+id:          table-filter
+name:        Filterable Table
+description: Flat row collection built around progressive filtering: a token bar that escalates into full query syntax, saved views that persist a filter set, column and grouping options, and a resizable detail pane.
+
+id:          form-wizard
+name:        Form Wizard
+description: Linear multi-step form that moves through one panel at a time, with a horizontal progress track pinned above rather than running down a rail, so every step keeps the full content width for its fields.
+
+id:          dashboard-cohort-funnel
+name:        Funnel & Cohort Dashboard
+description: Analytics for sequence and retention questions, pairing two shapes a plain dashboard cannot hold: a staged funnel where each step reads as drop-off against the one before, and a two-axis cohort matrix rendered as a heatmap.
+
+id:          gallery-hero
+name:        Gallery Hero
+description: Centered stack (headline, short blurb, call-to-action buttons) resolving into a multi-image photo grid rather than one wide picture, so the imagery reads as a set.
+
+id:          table-grouped
+name:        Grouped Table
+description: Row collection bundled into collapsible sections with per-group counts, so a long list reads as a handful of blocks that expand and collapse.
+
+id:          ide
+name:        IDE
+description: Dense multi-pane workspace of resizable, collapsible regions: a hierarchy tree on one flank, a single read-only code pane in the middle, a docked drawer along the bottom, an inspector opposite.
+
+id:          table-inbox
+name:        Inbox Table
+description: Two-pane message queue: the table indexes a reading pane rather than being the destination, with a divider you drag to resize.
+
+id:          incident-console
+name:        Incident Console
+description: Dense row queue with an inspector: severity-coded rows grouped by status, a search filter bar, a segmented status control, and a resizable detail pane for the selected row that opens as a bottom sheet on a phone.
+
+id:          form-wizard-inline
+name:        Inline Wizard
+description: Accordion wizard stacking every step in one column: the active step expands in place while finished ones collapse to a single line carrying their result and a way back in.
+
+id:          kanban-board
+name:        Kanban Board
+description: Horizontal lanes of draggable cards where the column itself is the status, so drag and drop between lanes is the state change.
+
+id:          login-card
+name:        Login Card
+description: Credential form inside an elevated centered card, third-party provider buttons separated from the fields by a divider, secondary sign-up and legal links beneath.
+
+id:          login-split
+name:        Login Split
+description: Credential form filling one half of a two-pane split, full-bleed media holding the other.
+
+id:          login-sso
+name:        Login SSO
+description: Progressive credential flow that branches on input: the email domain resolves an identity provider and redirects, with a password path as fallback.
+
+id:          messaging-shell
+name:        Messaging Shell (not ready)
+description: Team messaging app frame: side navigation of channels and direct messages with presence and unread counts, a message stream with a composer, and a thread panel that opens from a message's replies.
+
+id:          mixed-gallery
+name:        Mixed Gallery
+description: Featured grid: one wide 3:1 hero beside a 3:2 tile, over a row of three 3:2 tiles, with no captions.
+
+id:          detail-page
+name:        Order Detail
+description: Single-record detail in two columns: a summary header with status and actions, a repeating line-item list, a totals block that sums it, a chronological activity timeline below them, and a rail of notes, customer and fraud details.
+
+id:          editor
+name:        Page Editor
+description: Two-pane authoring workspace: a side panel with Blocks and Properties tabs beside a live canvas.
+
+id:          dashboard-composition
+name:        Portfolio Dashboard
+description: Analytics for a value-over-time question: balance and change tiles above a portfolio-value area chart beside a top-assets list, then market-today cards and a trending-stocks table.
+
+id:          product-detail
+name:        Product Detail
+description: Single-item detail pairing a media gallery with a selection column: variant swatches, a quantity stepper, primary and secondary commit actions, and collapsible specification sections below.
+
+id:          product-gallery
+name:        Product Gallery
+description: Uniform card grid where every tile carries media, title, supporting line, and a price.
+
+id:          dashboard-progress
+name:        Project Status Dashboard
+description: Status analytics mixing progress and time-axis shapes: a completion donut, a horizontal timeline of dated bars against a today marker, a per-owner table with progress and status, an at-risk list, and a burndown.
+
+id:          table-page
+name:        Searchable Table
+description: Flat table of uniform rows under a block of record-level facts, narrowed three ways at once - a full-text search box, a scope toggle, and per-column popovers - with sortable and filterable columns, per-row hover detail, and totals derived from the visible rows that flag themselves as partial while a filter is on.
+
+id:          dashboard-alert-rail
+name:        Service Monitoring Dashboard
+description: Always-on analytics with a triage rail: status-colored tiles with sparklines, multi-series time charts over a switchable window, and an independently scrolling alert column that folds into the content when narrow.
+
+id:          settings-dialog
+name:        Settings Dialog
+description: Preferences inside a modal container with searchable section navigation, so configuration happens without leaving whatever is underneath.
+
+id:          settings
+name:        Settings Form
+description: Preferences in three scrolling sections that each save on their own, beside a rail of settings pages, with a settings search in the header.
+
+id:          settings-sidebar
+name:        Settings Panels
+description: Preferences split into nav-switched panels: a persistent section list swaps the pane beside it, and rows edit in place rather than opening a separate form.
+
+id:          shell-nav
+name:        Shell Nav
+description: Application frame combining both navigation axes: a top menu bar with command-palette search over a resizable hierarchy rail, wrapping placeholder content.
+
+id:          side-gallery
+name:        Side Gallery
+description: Asymmetric split section: a copy column of headline, supporting text, and links held against a clustered image collage opposite.
+
+id:          shell-side-nav
+name:        Side Nav
+description: Application frame with a single collapsible, resizable left rail carrying grouped history and search, wrapping the main content.
+
+id:          table
+name:        Simple Table
+description: Flat row collection where columns sort, rows select into a bulk-action toolbar, and each row carries an overflow menu.
+
+id:          theme-showcase
+name:        Theme Showcase
+description: Multi-surface comparison shell: sample product screens (a storefront with an account dialog, checkout, chat, activity and inventory) rendered in the active theme on one responsive canvas.
+
+id:          shell-top-nav
+name:        Top Nav
+description: Application frame with horizontal navigation only: a centered bar whose items open full-width mega-menu panels, over placeholder content that keeps the entire width.
+
+id:          table-tree
+name:        Tree Table
+description: Hierarchical table where every parent row rolls up from its children - a code repository whose folders show the newest commit beneath them, beside a detail sidebar and a rendered README.
+
+id:          form-two-column
+name:        Two-column Form
+description: Form split into two columns: a heading, blurb and illustration on one flank beside the form card on the other, stacked on narrow screens.
+
+id:          form-wizard-vertical
+name:        Vertical Wizard
+description: Multi-step wizard with the steps in a fixed left rail that stays visible while the form scrolls, plus a side panel whose guidance follows the focused field.
+
+id:          work-item-detail
+name:        Work Item Detail
+description: Single work-item detail in two columns: a title with a status selector, a description, a subtask checklist with progress, an attachments block, and a comment and activity feed in the main column, plus a property rail with assignee, dates, labels, and linked items.
+
+Block Templates
+
+id:          AlertDialogDeleteConfirmation
+name:        AlertDialog - Delete
+description: A delete button that asks the user to confirm before deleting.
+
+id:          AlertDialogAsyncAction
+name:        AlertDialog - Loading
+description: A confirmation dialog that shows a spinner while the action runs.
+
+id:          AppShellShowcase
+name:        AppShell
+description: A basic app shell with content padding.
+
+id:          AppShellContentOnly
+name:        AppShell - Content Only
+description: Minimal shell with no navigation, useful for full-bleed pages, auth screens, or embedded views.
+
+id:          AppShellSideNavOnly
+name:        AppShell - Side Nav Only
+description: App shell with SideNav header providing app identity, no TopNav needed.
+
+id:          AppShellTopNavOnly
+name:        AppShell - Top Nav Only
+description: Simple layout with TopNav and no side navigation, suitable for landing pages.
+
+id:          AppShellTopNavWithSideNav
+name:        AppShell - Top Nav with Side Nav
+description: The most common layout with TopNav for app identity and SideNav for page-level navigation.
+
+id:          AppShellWithBanner
+name:        AppShell - With Banner
+description: Full layout with TopNav, SideNav, and a dismissable info banner above the top nav.
+
+id:          AspectRatioShowcase
+name:        AspectRatio
+description: Three aspect ratio containers at equal height (1:1, 4:3, and 16:9), each showing an image with its ratio labeled below.
+
+id:          AspectRatioWidescreen
+name:        AspectRatio - 16:9 Widescreen Image
+description: 16:9 widescreen aspect ratio wrapping an image.
+
+id:          AspectRatioCircleImage
+name:        AspectRatio - Circle Image
+description: Circular container via shape="ellipse" with ratio={1}, ideal for avatars and profile images.
+
+id:          AspectRatioImageGallery
+name:        AspectRatio - Image Gallery
+description: Grid of images with consistent 4:3 aspect ratios.
+
+id:          AspectRatioWithSkeleton
+name:        AspectRatio - Loading Skeleton
+description: Aspect ratio container with a skeleton loading placeholder.
+
+id:          AspectRatioSquareImage
+name:        AspectRatio - Square Image
+description: 1:1 square aspect ratio, ideal for avatars and Instagram-style images.
+
+id:          AvatarShowcase
+name:        Avatar
+description: Four extra-large avatars with profile photos, two of them with a status dot (online and busy).
+
+id:          AvatarFallbackChain
+name:        Avatar - Fallback Chain
+description: Demonstrates the avatar fallback chain: primary image, fallback image, initials, then default icon.
+
+id:          AvatarGroup
+name:        Avatar - Group
+description: Overlap multiple avatars in a row to represent a group of people.
+
+id:          AvatarInitialsFallback
+name:        Avatar - Initials
+description: Show initials instead of a photo.
+
+id:          AvatarInteractive
+name:        Avatar - Interactive
+description: Make an avatar interactive by passing `href` to render it as a link or `onClick` to render it as a button.
+
+id:          AvatarWithImage
+name:        Avatar - Photo
+description: Show a profile photo at different sizes.
+
+id:          AvatarWithStatus
+name:        Avatar - Status Dot
+description: Add a status dot to an avatar to show whether someone is online, away, or busy.
+
+id:          AvatarTooltip
+name:        Avatar - Tooltip
+description: By default an avatar shows its name in a tooltip on hover and keyboard focus.
+
+id:          AvatarUserCard
+name:        Avatar - User Card
+description: Place an avatar next to a name and role to create a user card row.
+
+id:          CommentPinShowcase
+name:        Avatar-first annotations
+description: Avatar-first annotation markers over an image: reviewers see who commented where and open a discussion from its pin.
+
+id:          AvatarGroupShowcase
+name:        AvatarGroup
+description: Overlapping avatar rows with a sliced visible set and a server-side overflow count.
+
+id:          AvatarGroupInteractive
+name:        AvatarGroup - Interactive
+description: A facepile whose avatars link to profiles, with an overflow indicator that opens the full member list.
+
+id:          AvatarGroupOverflowShowcase
+name:        AvatarGroupOverflow
+description: Overflow indicators for hidden avatars, including the default +N label and custom count text.
+
+id:          AvatarGroupOverflowCustomText
+name:        AvatarGroupOverflow - Custom Text
+description: Provide short custom children such as 12+ when the overflow count needs compact product-specific formatting.
+
+id:          AvatarGroupOverflowDefault
+name:        AvatarGroupOverflow - Default Count
+description: Use AvatarGroupOverflow without children to render the standard +N overflow count.
+
+id:          AvatarStatusDotShowcase
+name:        AvatarStatusDot
+description: AvatarStatusDot renders a presence indicator on an Avatar, with variants for positive, neutral, and negative states.
+
+id:          AvatarStatusDotVariants
+name:        AvatarStatusDot - Variants
+description: Presence dots on Avatars using the success, neutral, and error variants.
+
+id:          BadgeCategoryTags
+name:        Badge - Colors
+description: Tag items with color-coded categories like teams, priorities, or topics.
+
+id:          BadgeCountBadges
+name:        Badge - Counts
+description: Show a number inside a badge for notification counts, unread messages, or task totals.
+
+id:          BadgeStatusLabels
+name:        Badge - Status
+description: Show the state of an item like Active, Pending, or Failed.
+
+id:          BadgeShowcase
+name:        Badge - Variants
+description: All semantic and color badge variants in a single view.
+
+id:          BannerWithActionButton
+name:        Banner - Action
+description: Add a button to a banner so the user can act on the message.
+
+id:          BannerCollapsibleContent
+name:        Banner - Collapsible
+description: Combine an action button, dismiss control, and a collapsible detail area in one banner.
+
+id:          BannerDismissable
+name:        Banner - Dismiss
+description: Let the user close a banner after reading it.
+
+id:          BannerFloating
+name:        Banner - Floating
+description: A floating banner raised with `elevation="med"`.
+
+id:          BannerSectionVariant
+name:        Banner - Full Width
+description: A full-width banner with no border radius for page-level notifications.
+
+id:          BannerShowcase
+name:        Banner - Statuses
+description: All four status banners stacked: info, success, warning, and error.
+
+id:          BannerStatuses
+name:        Banner - Statuses
+description: All 4 banner statuses: info, success, warning, and error.
+
+id:          BaseTypeaheadShowcase
+name:        BaseTypeahead
+description: A custom result renderer that adds supporting metadata while BaseTypeahead retains option semantics and keyboard behavior.
+
+id:          BaseTypeaheadCustomSearch
+name:        BaseTypeahead - Custom Search Bar
+description: BaseTypeahead embedded inside a custom-styled wrapper.
+
+id:          BaseTypeaheadMenu
+name:        BaseTypeahead - Menu
+description: A filter field built on BaseTypeahead's `menu`.
+
+id:          DrawerShowcase
+name:        Basic
+description: Open a modal drawer from a single trigger.
+
+id:          BlockquoteShowcase
+name:        Blockquote - Showcase
+description: Blockquote with and without citation.
+
+id:          BlockquoteTestimonials
+name:        Blockquote - Testimonials
+description: Multiple quotes arranged in a card grid for a testimonials section.
+
+id:          BlockquoteWithCite
+name:        Blockquote - With Attribution
+description: A plain quote and a quote with a cite attribution.
+
+id:          BottomSheetShowcase
+name:        Bottom Sheet
+description: A mobile filter surface that rises from the bottom edge.
+
+id:          BottomSheetHeights
+name:        Bottom Sheet - Height variants
+description: Compares hug, capped, and tall starting heights for different amounts of content.
+
+id:          BottomSheetMobileKeyboard
+name:        Bottom Sheet - Mobile keyboard
+description: Uses a tall, scrollable form that keeps focused controls visible above the mobile keyboard.
+
+id:          BottomSheetSwitcherShowcase
+name:        Bottom Sheet - Multi-step flow
+description: A three-step flow of standalone sheets of different heights, driven by one state value: moving on replaces the open step in place.
+
+id:          BottomSheetNoScrim
+name:        Bottom Sheet - No scrim
+description: Keeps the page visible and interactive behind a non-modal bottom sheet.
+
+id:          BottomSheetSwitcherReviewFlow
+name:        Bottom Sheet - Review flow
+description: A two-step form flow of two standalone sheets driven by one state value: Continue replaces the review step with the confirmation in place, and Back returns.
+
+id:          BottomSheetSnapPoints
+name:        Bottom Sheet - Snap points
+description: Drag-to-resize stops: a half-height working surface, and a peek that slides away and thins the scrim.
+
+id:          BreadcrumbItemShowcase
+name:        BreadcrumbItem
+description: BreadcrumbItem represents a single step in a breadcrumb trail, supporting links, icons, current-page markers, and custom link components.
+
+id:          BreadcrumbItemBasic
+name:        BreadcrumbItem - Basic
+description: Breadcrumb links inside a Breadcrumbs trail.
+
+id:          BreadcrumbsShowcase
+name:        Breadcrumbs
+description: A breadcrumb trail showing page hierarchy with linked ancestors and a current page.
+
+id:          BreadcrumbsDeepHierarchy
+name:        Breadcrumbs - Deep Path
+description: A 5-level breadcrumb trail for deeply nested content.
+
+id:          BreadcrumbsWithIcons
+name:        Breadcrumbs - Icons
+description: Add icons before breadcrumb labels for quick recognition.
+
+id:          BreadcrumbsMenuItem
+name:        Breadcrumbs - Menu item
+description: Give a mid-trail crumb a `menu` prop to turn it into a menu trigger for switching between sibling destinations.
+
+id:          BreadcrumbsCustomSeparator
+name:        Breadcrumbs - Separators
+description: Swap the default "/" for a different character like chevrons, arrows, or dots.
+
+id:          BreadcrumbsSupportingVariant
+name:        Breadcrumbs - Variants
+description: Compare the default and supporting variants side by side.
+
+id:          ButtonWithEndSlot
+name:        Button - End Slot
+description: Buttons with a trailing badge showing a count or status.
+
+id:          ButtonFloating
+name:        Button - Floating
+description: A floating action button raised with `elevation="med"`.
+
+id:          ButtonWithIcon
+name:        Button - Icon
+description: Buttons with a leading icon that reinforces the label.
+
+id:          ButtonSizeVariants
+name:        Button - Sizes
+description: Small, medium, and large buttons side by side.
+
+id:          ButtonShowcase
+name:        Button - Variants
+description: All four button variants side by side: primary, secondary, ghost, and destructive.
+
+id:          ButtonVariants
+name:        Button - Variants
+description: All 4 button variants in default, disabled, and loading states.
+
+id:   ButtonGroupShowcase
+name: ButtonGroup
+
+id:          ButtonGroupBasic
+name:        ButtonGroup - Basic
+description: Three related actions joined into a single connected control.
+
+id:          ButtonGroupFloating
+name:        ButtonGroup - Floating
+description: A grouped action bar raised with `elevation="med"`.
+
+id:          CalendarShowcase
+name:        Calendar
+description: An interactive single-date calendar with a selected date.
+
+id:          CalendarConstraints
+name:        Calendar - Constraints
+description: Limit which dates can be selected using min/max bounds and custom rules like weekdays only.
+
+id:          CalendarRangeWithValue
+name:        Calendar - Range
+description: Pick a start and end date with the range highlighted between them.
+
+id:          CalendarSingle
+name:        Calendar - Single
+description: Pick one date from a month grid.
+
+id:          CalendarTwoMonths
+name:        Calendar - Two Months
+description: Two months side by side for selecting ranges that span a month boundary.
+
+id:          CardShowcase
+name:        Card
+description: A card with a heading and body text showing the default container style.
+
+id:          CardCallout
+name:        Card - Callout
+description: Muted-variant cards for tips, notes, or supplementary information.
+
+id:          CardElevations
+name:        Card - Elevations
+description: The four elevation levels side by side.
+
+id:          CardWithInnerLayout
+name:        Card - Layout
+description: A card with a structured header, content area, and footer with action buttons.
+
+id:          CardWithSimpleContent
+name:        Card - Simple
+description: A card with a heading and body text.
+
+id:          CardVariants
+name:        Card - Variants
+description: Default, muted, and color variants side by side.
+
+id:          CarouselShowcase
+name:        Carousel
+description: A horizontal carousel of cards with scroll-snap and navigation buttons.
+
+id:          CarouselCards
+name:        Carousel - Cards
+description: A horizontally scrollable row of cards with snap scrolling enabled.
+
+id:          CarouselSnap
+name:        Carousel - Snap
+description: Scroll-snap carousel with navigation buttons and team member cards.
+
+id:          CenterShowcase
+name:        Center
+description: Content centered horizontally and vertically inside a fixed-height container.
+
+id:          CenterHorizontal
+name:        Center - Horizontal Center
+description: A formatting control group centered with axis="horizontal" in the default horizontal writing mode.
+
+id:          CenterInsideACard
+name:        Center - Vertical & Horizontal Center
+description: An empty state with an icon, heading, and description centered both vertically and horizontally inside a card.
+
+id:          InternationalizationProvider02Overrides
+name:        Change one Astryx string across your app
+description: Reword an Astryx string for every component under the provider, without a full locale catalog.
+
+id:   ChatComposerShowcase
+name: ChatComposer
+
+id:          ChatComposerAttachments
+name:        ChatComposer - Attachments
+description: Chat composer with removable file tokens in a collapsible drawer.
+
+id:          ChatComposerFlat
+name:        ChatComposer - Flat
+description: The composer is raised by default (`elevation="low"`).
+
+id:          ChatComposerFooterActions
+name:        ChatComposer - Footer Actions
+description: Chat composer with dropdown menus for a model selector and settings in the footer, and a mic button in the send actions slot.
+
+id:          ChatComposerFullFeatured
+name:        ChatComposer - Full Featured
+description: Chat composer with all slots populated: collapsible attachment drawer, header actions, context progress bar, footer dropdown menus, and mic button.
+
+id:          ChatComposerSimple
+name:        ChatComposer - Simple
+description: Minimal chat composer with a placeholder and submit handler.
+
+id:          ChatComposerStreaming
+name:        ChatComposer - Streaming
+description: Chat composer with streaming state and a stop button.
+
+id:          ChatComposerValidation
+name:        ChatComposer - Validation
+description: Chat composer with error and warning status messages.
+
+id:          ChatComposerDrawerShowcase
+name:        ChatComposerDrawer
+description: Composer drawer with file tokens, a collapsible toggle, and header actions.
+
+id:          ChatComposerDrawerAttachments
+name:        ChatComposerDrawer - Attachments
+description: Drawer with two rows: a scrollable carousel of image thumbnails and a row of removable file tokens.
+
+id:          ChatComposerDrawerCollapsible
+name:        ChatComposerDrawer - Collapsible
+description: Drawer with many items and a collapse toggle.
+
+id:          ChatComposerDrawerFeedback
+name:        ChatComposerDrawer - Feedback
+description: Chat composer drawer with a feedback prompt and selectable lettered options.
+
+id:          ChatComposerDrawerWithProgress
+name:        ChatComposerDrawer - With Progress
+description: Drawer paired with a context progress bar in the header.
+
+id:   ChatComposerInputShowcase
+name: ChatComposerInput
+
+id:          ChatComposerInputControlledInput
+name:        ChatComposerInput - Controlled
+description: Controlled chat input with live value display.
+
+id:          ChatComposerInputDisabled
+name:        ChatComposerInput - Disabled
+description: Composer in a disabled state.
+
+id:          ChatComposerInputMentionTrigger
+name:        ChatComposerInput - Mentions
+description: Chat input with an @ trigger that opens a typeahead menu for mentioning users.
+
+id:          ChatComposerInputMultipleTriggers
+name:        ChatComposerInput - Multiple Triggers
+description: Chat input with both @ mentions and / commands.
+
+id:          ChatComposerInputSlashCommands
+name:        ChatComposerInput - Slash Commands
+description: Chat input with a / trigger for command selection.
+
+id:          ChatDictationButtonShowcase
+name:        ChatDictationButton
+description: Interactive dictation button connected to the SpeechRecognition API via useChatDictation.
+
+id:          ChatDictationButtonBasic
+name:        ChatDictationButton - Basic
+description: A dictation button wired to useChatDictation and placed in the sendActions slot of a ChatComposer.
+
+id:          ChatDictationDictationInComposer
+name:        ChatDictationButton - In Composer
+description: Dictation button placed in the sendActions slot of a chat composer.
+
+id:          ChatDictationSizes
+name:        ChatDictationButton - Sizes
+description: Small and medium dictation buttons side by side.
+
+id:          ChatDictationDictationStates
+name:        ChatDictationButton - States
+description: Dictation button in idle, listening, and speaking states side by side.
+
+id:   ChatLayoutShowcase
+name: ChatLayout
+
+id:          ChatLayoutPanelChat
+name:        ChatLayout - Panel View
+description: Narrow sidebar chat in a constrained container, set to compact density with the density prop.
+
+id:          ChatLayoutScrollButtonStates
+name:        ChatLayoutScrollButton
+description: Scroll button in hidden, visible, and expanded (with label) states.
+
+id:          ChatLayoutScrollButtonLabels
+name:        ChatLayoutScrollButton - Labels
+description: Scroll button with different labels for context-specific notifications like new messages, unread replies, or a generic scroll prompt.
+
+id:          ChatMessageShowcase
+name:        ChatMessage
+description: A user multi-bubble group with delivery status and an assistant ghost response with avatar, name, timestamp, and model info.
+
+id:          ChatMessageAvatarName
+name:        ChatMessage - Avatar & Name
+description: Messages with avatars and sender names.
+
+id:          ChatMessageGhost
+name:        ChatMessage - Ghost
+description: Ghost variant for messages without visible bubble boundaries.
+
+id:          ChatMessageMultiBubble
+name:        ChatMessage - Multi-Bubble
+description: Grouped bubbles using the group prop for corner radius reduction.
+
+id:          ChatMessageBubbleShowcase
+name:        ChatMessageBubble
+description: Grouped user bubbles with filled styling and a ghost-variant agent response, with timestamps and delivery status.
+
+id:          ChatMessageBubbleCustomContent
+name:        ChatMessageBubble - Custom Content
+description: Custom in-message content aligned to the bubble text column.
+
+id:          ChatMessageBubbleDensity
+name:        ChatMessageBubble - Density
+description: Compact, balanced, and spacious density modes side by side.
+
+id:          ChatMessageBubbleGrouping
+name:        ChatMessageBubble - Grouping
+description: Multi-bubble messages using first, middle, and last group positions.
+
+id:          ChatMessageBubbleMetadata
+name:        ChatMessageBubble - Metadata
+description: Bubbles with name and metadata slots aligned to bubble padding.
+
+id:          ChatMessageBubbleVariants
+name:        ChatMessageBubble - Variants
+description: A filled bubble on a user message and a ghost bubble on an assistant message.
+
+id:          ChatMessageListShowcase
+name:        ChatMessageList
+description: Basic AI chat conversation with user and assistant messages.
+
+id:          ChatMessageListDensity
+name:        ChatMessageList - Density
+description: Side-by-side comparison of compact, balanced, and spacious densities.
+
+id:          ChatMessageListFullFeatured
+name:        ChatMessageList - Full Featured
+description: Conversation showcasing system messages, multi-bubble grouping, markdown, code blocks, and metadata.
+
+id:          ChatMessageMetadataShowcase
+name:        ChatMessageMetadata
+description: Three-message conversation showcasing error status with retry, delivery status, and full footer actions with model label.
+
+id:          ChatMessageMetadataFooter
+name:        ChatMessageMetadata - Footer Actions
+description: Assistant message with footer actions: copy, retry, thumbs up/down, and model label.
+
+id:          ChatMessageMetadataStatus
+name:        ChatMessageMetadata - Status
+description: All 5 delivery statuses (sending, sent, delivered, read, and error), each with a timestamp.
+
+id:          ChatMessageMetadataTimestamp
+name:        ChatMessageMetadata - Timestamps
+description: Timestamp-only metadata on user and assistant messages.
+
+id:          ChatSendButtonShowcase
+name:        ChatSendButton
+description: Ready, custom icon, and streaming states of the send button.
+
+id:          ChatSendButtonCustomIcon
+name:        ChatSendButton - Custom Icon
+description: Send buttons with custom icons via sendIcon and stopIcon props.
+
+id:          ChatSendButtonInComposer
+name:        ChatSendButton - In Composer
+description: Send button inside ChatComposer, where it reads state from context automatically.
+
+id:          ChatSendButtonStates
+name:        ChatSendButton - States
+description: Disabled, ready, and streaming states at the default size.
+
+id:          ChatSystemMessageShowcase
+name:        ChatSystemMessage
+description: System messages for date dividers, status updates, and informational notices.
+
+id:          ChatSystemMessageWithIcon
+name:        ChatSystemMessage - Icon
+description: System messages with a leading icon that reinforces the message type.
+
+id:          ChatSystemMessageStatusUpdates
+name:        ChatSystemMessage - Status Updates
+description: Realistic status messages in a conversation flow showing membership changes, timestamps, and resolution notices.
+
+id:          ChatSystemMessageVariants
+name:        ChatSystemMessage - Variants
+description: Default and divider variants side by side.
+
+id:   ChatTokenizedTextShowcase
+name: ChatTokenizedText
+
+id:          ChatTokenizedTextBasic
+name:        ChatTokenizedText - Basic
+description: A message with @mention tokens.
+
+id:          ChatTokenizedTextColors
+name:        ChatTokenizedText - Colors
+description: Tokens with different color variants to distinguish mentions, bugs, and features.
+
+id:   ChatToolCallsShowcase
+name: ChatToolCalls
+
+id:          ChatToolCallsInteractiveToolCalls
+name:        ChatToolCalls - Expandable
+description: Tool calls with expandable result details showing diffs and command output in code blocks.
+
+id:          ChatToolCallsToolCallsWithNodes
+name:        ChatToolCalls - Simple
+description: A single inline tool call above a collapsible multi-call group with diff stats.
+
+id:          ChatToolCallsStatuses
+name:        ChatToolCalls - Statuses
+description: All four status states (pending, running, complete, and error) shown together in a single group.
+
+id:          CheckboxInputShowcase
+name:        CheckboxInput
+description: A checked and an unchecked interactive checkbox.
+
+id:          CheckboxInputIndeterminateState
+name:        CheckboxInput - Indeterminate
+description: A "select all" checkbox that controls a group of options.
+
+id:          CheckboxInputBasic
+name:        CheckboxInput - States
+description: Checkboxes with labels and descriptions in checked, unchecked, and disabled states.
+
+id:          CheckboxInputStatusVariations
+name:        CheckboxInput - Status
+description: Checkboxes with error, warning, and success validation messages.
+
+id:   CheckboxListShowcase
+name: CheckboxList
+
+id:          CheckboxListSelectAllPattern
+name:        CheckboxList - Select All With Indeterminate
+description: A "select all" toggle at the top of a checkbox list that switches to an indeterminate dash when only some items are checked, useful for bulk actions like exporting documents or assigning permissions where users often want everything at once.
+
+id:          CheckboxListWithEndContent
+name:        CheckboxList - With End Content
+description: Badges in the trailing slot show contextual info, like a price or status, next to each option without cluttering the label, so users can compare choices at a glance.
+
+id:          CheckboxListItemShowcase
+name:        CheckboxListItem
+description: Checkbox list items with labels, descriptions, and different states including disabled.
+
+id:          CheckboxListItemBasic
+name:        CheckboxListItem - Basic
+description: Checkbox items with labels and descriptions inside a controlled CheckboxList.
+
+id:          CitationInlineText
+name:        Citation - Inline Text
+description: Citations embedded within a paragraph of text, showing how they flow inline with surrounding content.
+
+id:          CitationShowcase
+name:        Citation - Showcase
+description: All citation variants at a glance: label chips and numbered badges, with and without icons and links.
+
+id:          CitationSourceList
+name:        Citation - Source List
+description: A list of citation sources with icons, as you might show at the end of an AI-generated response or article footer.
+
+id:          ClickableCardShowcase
+name:        ClickableCard
+description: A clickable card that navigates on click.
+
+id:          ClickableCardElevated
+name:        ClickableCard - Elevated
+description: A clickable card raised with `elevation="med"` so the shadow signals the whole surface is interactive.
+
+id:          ClickableCardWithNestedButton
+name:        ClickableCardWithNestedButton
+description: A product card that navigates on click but has an independent "Add to cart" button inside.
+
+id:          CodeShowcase
+name:        Code
+description: Inline code snippets inside a sentence showing how Code renders alongside body text.
+
+id:          CodeBlockJSONConfig
+name:        Code - Config
+description: A JSON configuration file with a title bar and line numbers.
+
+id:          CodeVariousContent
+name:        Code - Content Types
+description: Inline code used for variables, terminal commands, CSS properties, file paths, and keyboard shortcuts.
+
+id:          CodeBlockHighlightedLines
+name:        Code - Highlighted
+description: TypeScript code with specific lines highlighted to draw attention to a key section.
+
+id:          CodeInlineInParagraph
+name:        Code - Inline
+description: Inline code references mixed within a paragraph of body text.
+
+id:          CodeBlockScrollableBlock
+name:        Code - Scrollable
+description: A long code block with a max height that enables vertical scrolling.
+
+id:          CodeBlockBashCommand
+name:        Code - Snippet
+description: Short terminal commands with no header: the copy button sits in its own column beside the code, so a one-line command reads as a single row and a long line ends before the button instead of running under it.
+
+id:          CodeBlockTerminal
+name:        Code - Terminal
+description: A dark terminal-style command block: a bash CodeBlock wrapped in SyntaxTheme with the GitHub Dark preset, copy button on, and no line numbers.
+
+id:          CodeAcrossTextSizes
+name:        Code - Text Sizes
+description: Inline code rendered inside heading, body, supporting, and label text.
+
+id:          CodeBlockShowcase
+name:        CodeBlock
+description: A syntax-highlighted TypeScript code block with line numbers, a title bar, and a copy button.
+
+id:          CollapsibleShowcase
+name:        Collapsible
+description: An accordion group with three collapsible sections in single mode: opening one closes the others.
+
+id:          CollapsibleControlledAccordion
+name:        Collapsible - Controlled
+description: Manage the open section from parent state, so something other than a click can move it: a URL parameter, a form jumping to the step that failed validation, or the Previous/Next controls shown here.
+
+id:          CollapsibleDividedAccordion
+name:        Collapsible - FAQ
+description: FAQ built with hasDividers: row hairlines and density padding with no custom CSS.
+
+id:          CollapsibleMultipleAccordion
+name:        Collapsible - Multiple Mode
+description: Several sections open at once, for comparing across them - feature lists, pricing tiers.
+
+id:          CollapsibleSingleAccordion
+name:        Collapsible - Single Mode
+description: Only one section open at a time, so a single body of content competes for attention.
+
+id:          CollapsibleWithoutCard
+name:        Collapsible - With Dividers
+description: A flat list on the page background with hand-placed Dividers, for detail panels and sidebars where cards would add too much weight.
+
+id:          CollapsibleGroupShowcase
+name:        CollapsibleGroup
+description: CollapsibleGroup coordinates its Collapsible children: with type="single", opening one closes the others.
+
+id:          CollapsibleGroupAccordion
+name:        CollapsibleGroup - Density
+description: density sets the block padding on every row in the group, so a list of sections can be tuned to the surface it sits on without touching the rows.
+
+id:          CommandPaletteShowcase
+name:        CommandPalette
+description: Basic command palette with static items and keyboard navigation.
+
+id:          CommandPaletteAsyncSearch
+name:        CommandPalette - Async Search
+description: Server-side search with loading spinner and custom empty states.
+
+id:          CommandPaletteCustomFooter
+name:        CommandPalette - Custom Footer
+description: Command palette with a custom footer tip message.
+
+id:          CommandPaletteAutoGrouped
+name:        CommandPalette - Grouped
+description: Command palette with items grouped via auxiliaryData.group.
+
+id:          CommandPalettePickerMode
+name:        CommandPalette - Picker Mode
+description: Single-value picker with persistent selection and check indicator.
+
+id:          CommandPaletteRichItems
+name:        CommandPalette - Rich Items
+description: Custom item rendering with icons, keyboard shortcuts, and keyword search.
+
+id:          CommandPaletteEmptyShowcase
+name:        CommandPaletteEmpty
+description: Command palette empty state shown when no commands are available.
+
+id:          CommandPaletteEmptyBasic
+name:        CommandPaletteEmpty - Basic
+description: A command palette with no results, showing a custom empty message via emptyBootstrapText.
+
+id:          CommandPaletteFooterShowcase
+name:        CommandPaletteFooter
+description: Command palette footer with custom tip content.
+
+id:          CommandPaletteFooterBasic
+name:        CommandPaletteFooter - Basic
+description: A command palette footer with no children, rendering the built-in keyboard navigation hints.
+
+id:          CommandPaletteGroupShowcase
+name:        CommandPaletteGroup
+description: Command palette groups in both data-driven (auxiliaryData.group) and composed (CommandPaletteGroup + CommandPaletteItem) forms.
+
+id:          CommandPaletteGroupBasic
+name:        CommandPaletteGroup - Basic
+description: Command palette items organized under group headings using the composed CommandPaletteGroup form.
+
+id:          CommandPaletteInputShowcase
+name:        CommandPaletteInput
+description: Command palette search input with a custom placeholder and a keyboard shortcut hint in the endContent slot.
+
+id:          CommandPaletteInputBasic
+name:        CommandPaletteInput - With End Content
+description: Custom placeholder and a keyboard shortcut badge in the trailing slot via endContent.
+
+id:          CommandPaletteItemShowcase
+name:        CommandPaletteItem
+description: An inline command palette whose items pair each command label with its keyboard shortcut through renderItem.
+
+id:          CommandPaletteItemBasic
+name:        CommandPaletteItem - Basic
+description: Selectable command palette items inside a CommandPaletteList, including highlighted and disabled states.
+
+id:          CommandPaletteListShowcase
+name:        CommandPaletteList
+description: Scrollable command palette list with grouped items, including a highlighted item, composed without a full CommandPalette.
+
+id:          CommandPaletteListBasic
+name:        CommandPaletteList - Item States
+description: Flat list showing the highlighted, selected, and disabled item states.
+
+id:          ComplexSelectorShowcase
+name:        ComplexSelector
+description: A two-axis picker: choose a fruit and a ripeness level from one control.
+
+id:          ComplexSelectorDeadlinePicker
+name:        ComplexSelector - Deadline Picker
+description: A multi-step deadline field: pick a preset like Today or Next week, or switch to a custom date and time before applying.
+
+id:          ComplexSelectorTreeSearch
+name:        ComplexSelector - Tree Search
+description: A destination picker that combines a search field with a TreeList hierarchy.
+
+id:          ContextMenuShowcase
+name:        ContextMenu
+description: An adaptive context area that supports long-press on compact touch screens and right-click elsewhere.
+
+id:          ContextMenuBasic
+name:        ContextMenu - Basic
+description: An adaptive context area: long-press opens a BottomSheet on compact touch screens, while right-click opens a cursor-positioned menu elsewhere.
+
+id:          ContextMenuBottomSheet
+name:        ContextMenu - Bottom Sheet
+description: A ContextMenu using the explicit BottomSheet presentation.
+
+id:          ContextMenuItemShowcase
+name:        ContextMenuItem
+description: Context menu with custom-rendered items using ContextMenuItem for icons and descriptions.
+
+id:          ContextMenuItemBasic
+name:        ContextMenuItem - Basic
+description: Context menu items with labels and secondary descriptions.
+
+id:          AnimatorPlayingCardsVanilla
+name:        createAnimator - Playing cards in plain JavaScript
+description: The playing card from the useAnimator example, built in plain JavaScript with createAnimator and pointer events: it follows a drag, springs back on a gentle release, flies off with momentum on a quick flick, and a button discards it from the keyboard.
+
+id:          DragToSnapPointsCardVanilla
+name:        createDragToSnapPoints - Playing card in plain JavaScript
+description: The three-place playing card from the useDragToSnapPoints example, built in plain JavaScript with createDragToSnapPoints: a sideways drag settles it on the nearest place or the next after a flick, buttons settle it from the keyboard, and a live region announces the place.
+
+id:          DateInputShowcase
+name:        DateInput
+description: A date input field with a calendar popover.
+
+id:          DateInputClearable
+name:        DateInput - Clearable
+description: Date input with a clear button that resets the value.
+
+id:          DateInputWithDescription
+name:        DateInput - Description
+description: Date input with helper text below the label explaining what the field expects.
+
+id:          DateInputFormats
+name:        DateInput - Formats
+description: The format prop reuses Timestamp's format vocabulary to control how the committed value is displayed: date, date_long (default), date_weekday, and system_date, or a function for a fully custom string.
+
+id:          DateInputDateRange
+name:        DateInput - Min/Max Constraints
+description: Date input constrained to a min/max window.
+
+id:          DateInputWithValidation
+name:        DateInput - Validation
+description: Date input in all three status states: error, warning, and success.
+
+id:          DateRangeInputShowcase
+name:        DateRangeInput
+description: A date range picker with a button trigger and dual-month calendar popover with preset ranges.
+
+id:          DateRangeInputWithValidation
+name:        DateRangeInput - Validation
+description: Date range input in all three status states: error, warning, and success.
+
+id:          DateRangeInputWithPresets
+name:        DateRangeInput - With Presets
+description: Date range picker with quick-select presets for common periods.
+
+id:          DateTimeInputShowcase
+name:        DateTimeInput
+description: A combined date and time picker.
+
+id:          DateTimeInputWithValidation
+name:        DateTimeInput - Validation
+description: DateTimeInput in all three status states: error, warning, and success.
+
+id:          DialogShowcase
+name:        Dialog
+description: Modal dialog with a header, body content, and close button.
+
+id:          DialogAdaptivePresentation
+name:        Dialog - Adaptive presentation
+description: Opt-in recipe for an AdaptiveDialog wrapper: Dialog remains the default everywhere, while touchPresentation="bottom-sheet" switches only at lg and below when pointer is coarse and hover is unavailable.
+
+id:          DialogConfirmationDialog
+name:        Dialog - Confirmation
+description: Asks the user to confirm a destructive action before it happens.
+
+id:          DialogFormDialog
+name:        Dialog - Form
+description: Collects user input without navigating away from the page.
+
+id:          DialogFullscreenDialog
+name:        Dialog - Fullscreen
+description: Takes over the entire viewport for content that needs maximum space.
+
+id:          DialogWithSubtitle
+name:        Dialog - Required
+description: Cannot be dismissed by Escape or backdrop click; the user must explicitly choose an action.
+
+id:          DialogScrollingContent
+name:        Dialog - Scrollable
+description: Constrains the dialog height and scrolls the body when content overflows.
+
+id:          DialogHeaderShowcase
+name:        DialogHeader
+description: DialogHeader provides a structured header for dialogs with slots for title, subtitle, close button, and optional start or end content.
+
+id:          DialogHeaderBasic
+name:        DialogHeader - Basic
+description: A DialogHeader with a title, subtitle, and close button, placed in the header slot of a Dialog Layout.
+
+id:          DividerFullBleed
+name:        Divider - Full Bleed
+description: Divider that extends past container padding to span the full width.
+
+id:          DividerShowcase
+name:        Divider - Variants
+description: Horizontal dividers in subtle and strong variants, plus a labeled divider.
+
+id:          DividerVariants
+name:        Divider - Variants
+description: Subtle, labeled, and strong dividers in a single card.
+
+id:          DividerVertical
+name:        Divider - Vertical
+description: Vertical dividers separating side-by-side metrics.
+
+id:          DrawerHeaderShowcase
+name:        DrawerHeader
+description: DrawerHeader provides a structured header for drawers with slots for title, subtitle, close button, and optional start or end content.
+
+id:          DropdownMenuShowcase
+name:        DropdownMenu
+description: A button that opens a dropdown menu with action items.
+
+id:          DropdownMenuActions
+name:        DropdownMenu - Actions
+description: Action menu with dividers separating safe and destructive operations.
+
+id:          DropdownMenuWithDisabledItems
+name:        DropdownMenu - Disabled
+description: Menu with selectively disabled items based on permissions.
+
+id:          DropdownMenuNoChevron
+name:        DropdownMenu - Icon Trigger
+description: Overflow menu triggered by an icon-only button with no chevron or label text.
+
+id:          DropdownMenuBottomSheet
+name:        DropdownMenu - Presentation by media query
+description: Runs its own media query and passes presentation="bottom-sheet" on compact touch surfaces and presentation="popover" otherwise.
+
+id:          DropdownMenuWithSections
+name:        DropdownMenu - Sections
+description: Menu items organized into titled sections for easy scanning.
+
+id:          DropdownMenuWithSubmenu
+name:        DropdownMenu - Submenu
+description: Action menu with a nested submenu.
+
+id:          DropdownMenuGroupShowcase
+name:        DropdownMenuGroup
+description: A compound-mode menu whose rows are titled in groups.
+
+id:          DropdownMenuGroupWithSelectable
+name:        DropdownMenuGroup - Selectable rows
+description: Titled groups around a radio group and checkbox rows - the rows the data API cannot express, which is why the heading lives in compound mode.
+
+id:          DropdownMenuItemShowcase
+name:        DropdownMenuItem
+description: Dropdown menu with custom-rendered items using DropdownMenuItem for icons and descriptions.
+
+id:          DropdownMenuItemBasic
+name:        DropdownMenuItem - Basic
+description: Dropdown menu items with labels and secondary descriptions.
+
+id:          DrawerForm
+name:        Edit form with footer actions
+description: Compose a Layout with DrawerHeader, the fields in LayoutContent, and Cancel and Save in a pinned LayoutFooter.
+
+id:          EmptyStateShowcase
+name:        EmptyState
+description: A no-results empty state with an icon, descriptive message, and a call-to-action button.
+
+id:          EmptyStateActions
+name:        EmptyState - Actions
+description: Full empty state with icon, message, and action buttons.
+
+id:          EmptyStateCompact
+name:        EmptyState - Compact
+description: Smaller empty state with reduced spacing for constrained areas.
+
+id:          EmptyStateContainer
+name:        EmptyState - Container
+description: Empty state wrapped in a Card for first-time setup or onboarding.
+
+id:          FieldShowcase
+name:        Field
+description: A Field around a native email input, a control with no field shell of its own: Field adds the label, description, required marker, and validation status, and the input points at them with its id and aria-describedby.
+
+id:          FieldLabelShowcase
+name:        FieldLabel
+description: Standalone field labels demonstrating required, optional, tooltip, and icon variations.
+
+id:          FieldLabelBasic
+name:        FieldLabel - Basic
+description: Standalone labels with required and optional indicators and a helper description.
+
+id:          FieldStatusShowcase
+name:        FieldStatus
+description: Detached field status messages in error, warning, and success states.
+
+id:          FieldStatusBasic
+name:        FieldStatus - Basic
+description: Detached error and success messages for validation feedback.
+
+id:   FileInputShowcase
+name: FileInput
+
+id:          FileInputBasic
+name:        FileInput - Basic
+description: A controlled single-file upload with accepted types, a size limit, and helper text.
+
+id:          FormLayoutShowcase
+name:        FormLayout
+description: A vertical form layout with nested horizontal rows for paired fields.
+
+id:          FormLayoutHorizontal
+name:        FormLayout - Horizontal
+description: Two fields side by side for naturally paired inputs like first and last name
+
+id:          FormLayoutMixedControls
+name:        FormLayout - Mixed Controls
+description: Form with different control types: text input, selector, and checkboxes
+
+id:          FormLayoutNested
+name:        FormLayout - Nested Address Form
+description: Address form mixing vertical and horizontal layouts for grouped fields
+
+id:          FormLayoutHorizontalLabels
+name:        FormLayout - Settings Form
+description: Settings form with labels placed beside their inputs
+
+id:   GridShowcase
+name: Grid
+
+id:          GridGalleryExample
+name:        Grid - Card Gallery
+description: Card gallery with responsive columns that maintain consistent widths
+
+id:          GridWithGridSpan
+name:        Grid - Column Spanning
+description: Grid with featured items spanning multiple columns and rows
+
+id:          GridDashboardLayout
+name:        Grid - Dashboard Layout
+description: Dashboard layout with mixed-size widgets and a full-width summary row
+
+id:          GridResponsiveAutoFit
+name:        Grid - Responsive Auto-Fit
+description: Responsive grid where cards stretch to fill remaining space
+
+id:          GridSpanShowcase
+name:        GridSpan
+description: GridSpan lets a grid item span multiple columns or rows within an Grid, enabling masonry-style and asymmetric layouts.
+
+id:          GridSpanColumns
+name:        GridSpan - Columns
+description: Grid items spanning two of three columns.
+
+id:   HeadingShowcase
+name: Heading
+
+id:          HeadingCardGrid
+name:        Heading - Card Grid
+description: A card with a heading and a description clamped to two lines.
+
+id:          HeadingPageLayout
+name:        Heading - Page Hierarchy
+description: Real-world page layout demonstrating heading levels h1 through h3 with supporting text
+
+id:          HeadingTruncation
+name:        Heading - Truncation
+description: Single-line and multi-line heading truncation with ellipsis for constrained layouts
+
+id:          CommentPinInMargin
+name:        Host-owned placement
+description: A margin comment marker beside a document passage: a reader opens the discussion from a compact avatar button in the trailing margin.
+
+id:          HoverCardShowcase
+name:        HoverCard
+description: A hover card that shows a user profile preview when hovering over or focusing a trigger button.
+
+id:          HoverCardInlineTextHoverCard
+name:        HoverCard - Definition
+description: Shows a term definition on hover within a paragraph.
+
+id:          HoverCardInteractiveContent
+name:        HoverCard - Link Preview
+description: Shows a page summary when hovering a link: title, description, and URL.
+
+id:          HoverCardProfileHoverCard
+name:        HoverCard - Profile Preview
+description: Shows a user profile summary on hover with avatar, handle, bio, and join date.
+
+id:          HStackShowcase
+name:        HStack
+description: Demonstrates HStack arranging items horizontally with different gaps and alignments.
+
+id:          HStackBasic
+name:        HStack - Basic
+description: Items arranged in a horizontal row with a consistent gap and centered vertical alignment.
+
+id:   IconShowcase
+name: Icon
+
+id:          IconNonSemanticColors
+name:        Icon - Non-Semantic Colors
+description: Non-semantic color palette for icons.
+
+id:          IconSemanticColors
+name:        Icon - Semantic Colors
+description: All semantic icon color variants with labels.
+
+id:          IconSizes
+name:        Icon - Size Variants
+description: All icon sizes from extra-small to large.
+
+id:          IconStatusIcons
+name:        Icon - Status Indicators
+description: Status list using semantic icons for success, warning, error, and info.
+
+id:          IconButtonShowcase
+name:        IconButton
+description: An icon button with a wrench icon.
+
+id:          IconButtonActionBar
+name:        IconButton - Action Bar
+description: Row of ghost icon buttons for a compact action toolbar
+
+id:          IconButtonFloating
+name:        IconButton - Floating
+description: A floating action button (FAB).
+
+id:          IconButtonLoadingToggle
+name:        IconButton - Loading State
+description: Icon buttons that show a loading spinner on click for async feedback
+
+id:          IconButtonTooltipIconButton
+name:        IconButton - With Tooltips
+description: Icon buttons with tooltips that explain each action on hover
+
+id:   InfoTipShowcase
+name: InfoTip
+
+id:          InfoTipMetricDefinitions
+name:        InfoTip - Metric Definitions
+description: A row of metrics, each label followed by an InfoTip that defines how the value is counted.
+
+id:          InfoTipPermissionNotes
+name:        InfoTip - Permission Notes
+description: Read-only settings whose labels carry an InfoTip that says who can change each value.
+
+id:   InputGroupShowcase
+name: InputGroup
+
+id:          InputGroupBasic
+name:        InputGroup - Basic
+description: A currency field with static prefix and suffix addons around a TextInput.
+
+id:   ItemShowcase
+name: Item
+
+id:          ItemBasicItem
+name:        Item - Basic
+description: A basic item with a label, supporting description, and end-aligned timestamp.
+
+id:          ItemDocumentTabs
+name:        Item - Document Tabs
+description: Single-row, horizontally scrollable document switcher with compact selected rows, leading file icons, instant reveal-on-hover close actions with reserved geometry, stable separators, and an add control outside the scroll area.
+
+id:          ItemWithMetadata
+name:        Item - Metadata
+description: Status rows with an icon, a title, a short description, and end-aligned metadata such as a timestamp or a status badge, here build, memory, and sync events.
+
+id:          ItemWithMedia
+name:        Item - Start Content
+description: Items with leading avatars and icons in the startContent slot.
+
+id:   KbdShowcase
+name: Kbd
+
+id:          KbdInlineInstructions
+name:        Kbd - Inline Instructions
+description: Keyboard shortcuts rendered inline within instructional text
+
+id:          KbdMenuShortcuts
+name:        Kbd - Menu Shortcuts
+description: Menu-style list pairing action labels with their keyboard shortcuts
+
+id:          KbdModifierCombos
+name:        Kbd - Modifier Combinations
+description: Modifier combinations and special keys rendered as shortcut badges
+
+id:   LayoutShowcase
+name: Layout
+
+id:          LayoutBasicCardLayout
+name:        Layout - Basic Card
+description: A card layout with header, scrollable content area, and footer with action buttons.
+
+id:          LayoutContentOnlyLayout
+name:        Layout - Content Only
+description: A minimal layout with just a content area inside a card, without header or footer.
+
+id:          LayoutContentWidth
+name:        Layout - Content Width
+description: A layout using contentWidth to constrain and center content while keeping dividers full-bleed.
+
+id:          LayoutDualPanelLayout
+name:        Layout - Dual Panel
+description: A file browser style layout with start panel for folders, main content for files, and end panel for details.
+
+id:          LayoutFullBleedContent
+name:        Layout - Full Bleed Content
+description: A layout where content extends edge-to-edge with zero padding, ideal for tables or images.
+
+id:          LayoutSidebarLayout
+name:        Layout - Sidebar Navigation
+description: A settings page layout with a navigation sidebar panel, content area, header, and footer.
+
+id:          LayoutContentShowcase
+name:        LayoutContent
+description: LayoutContent is the scrollable main content area within a Layout, providing automatic padding and scroll containment between the header and footer.
+
+id:          LayoutContentBasic
+name:        LayoutContent - Basic
+description: A scrollable main content area below a fixed header.
+
+id:          LayoutFooterShowcase
+name:        LayoutFooter
+description: LayoutFooter is a fixed footer slot within a Layout, pinned to the bottom for persistent actions like form buttons or navigation.
+
+id:          LayoutFooterActions
+name:        LayoutFooter - Actions
+description: A fixed footer with end-aligned action buttons below scrollable content.
+
+id:          LayoutHeaderShowcase
+name:        LayoutHeader
+description: LayoutHeader is a fixed header slot within a Layout, pinned to the top for titles, navigation, and action buttons.
+
+id:          LayoutHeaderWithActions
+name:        LayoutHeader - With Actions
+description: A fixed page header with a title and a primary action, above scrollable content.
+
+id:          LayoutPanelShowcase
+name:        LayoutPanel
+description: LayoutPanel is a sidebar slot within a Layout, used for navigation, detail views, or secondary content alongside the main content area.
+
+id:          LayoutPanelNavigation
+name:        LayoutPanel - Navigation
+description: A fixed-width side panel holding a navigation list next to the main content.
+
+id:          LightboxShowcase
+name:        Lightbox
+description: A fullscreen image viewer with caption.
+
+id:          LightboxGallery
+name:        Lightbox - Gallery
+description: A thumbnail grid that opens a fullscreen gallery.
+
+id:          LightboxVideo
+name:        Lightbox - Video
+description: Opens a video in the lightbox.
+
+id:          LightboxZoom
+name:        Lightbox - Zoom
+description: A lightbox with zoom and pan enabled.
+
+id:          LinkShowcase
+name:        Link
+description: A standalone link.
+
+id:          LinkExternalLinks
+name:        Link - External Links
+description: A vertical list of external links that open in a new tab with an indicator icon.
+
+id:          LinkInlineLink
+name:        Link - Inline Text
+description: A link embedded within a paragraph of body text.
+
+id:          LinksWithTooltips
+name:        Link - With Tooltips
+description: Horizontal row of standalone links with descriptive hover tooltips.
+
+id:          LinkProviderCustomLink
+name:        Link Provider - Custom Link Component
+description: Routes every Astryx link through a custom component that intercepts the click, the hook frameworks like Next.js use for client-side navigation.
+
+id:   ListShowcase
+name: List
+
+id:          ListBasicList
+name:        List - Basic
+description: Simple list with labels and descriptions for settings-style layouts.
+
+id:          ListBulletedFeatures
+name:        List - Bulleted Features
+description: Bulleted list of feature highlights using disc markers.
+
+id:          ListMessageList
+name:        List - Message List
+description: Chat-style message list with avatars, preview text, and unread badges.
+
+id:          ListOrderedSteps
+name:        List - Ordered Steps
+description: Numbered step-by-step instructions using decimal list markers.
+
+id:          ListItemBasicItem
+name:        List Item - Basic
+description: Basic list items with labels and descriptions.
+
+id:          ListItemWithMedia
+name:        List Item - Media
+description: List items with leading avatars and icons.
+
+id:          ListItemWithMetadata
+name:        List Item - Metadata
+description: List items with end-aligned metadata.
+
+id:          ListItemShowcase
+name:        ListItem
+description: List items with icons, descriptions, and end content slots demonstrating the full ListItem API.
+
+id:          InternationalizationProvider01ShippedLocale
+name:        Load a shipped Astryx locale catalog
+description: Load a locale catalog shipped by Astryx and re-render InternationalizationProvider with a new locale to update Astryx strings live.
+
+id:          MarkdownShowcase
+name:        Markdown
+description: Rich markdown content with headings, lists, and formatting.
+
+id:          MarkdownCitedContent
+name:        Markdown - Cited Content
+description: Markdown with citation chips linked to external sources
+
+id:          MarkdownCompactAIResponse
+name:        Markdown - Compact AI Response
+description: Compact markdown styled for AI responses with shifted heading levels
+
+id:          MarkdownDataTable
+name:        Markdown - Data Table
+description: Comparison table rendered from a markdown string
+
+id:          MarkdownRichContent
+name:        Markdown - Rich Content
+description: Markdown with headings, lists, code blocks, tables, blockquotes, and task lists
+
+id:          MediaThemeImageOverlay
+name:        MediaTheme - Image Overlay
+description: A common image card pattern: place text and actions over a dark gradient and wrap the overlay content in MediaTheme mode="dark".
+
+id:          MediaThemeLightScrim
+name:        MediaTheme - Light Scrim
+description: A light scrim over an image.
+
+id:          MediaThemeShowcase
+name:        MediaTheme - Media Overlay
+description: A compact media overlay showing MediaTheme adapting text, icons, badges, and button variants over an image-backed dark surface.
+
+id:   MetadataListShowcase
+name: MetadataList
+
+id:          MetadataListBasicMetadata
+name:        MetadataList - Basic
+description: Single-column key-value metadata list.
+
+id:          MetadataListCollapsibleMetadata
+name:        MetadataList - Collapsible
+description: Metadata list with a show-more toggle after a set number of items.
+
+id:          MetadataListHorizontalMetadata
+name:        MetadataList - Horizontal
+description: Horizontal metadata items for compact inline display.
+
+id:          MetadataListMultiColumnMetadata
+name:        MetadataList - Multi-Column
+description: Multi-column metadata grid with token tags.
+
+id:          MetadataListItemShowcase
+name:        MetadataListItem
+description: Metadata list items displaying labeled values in various formats including text, badges, and links.
+
+id:          MetadataListItemBasic
+name:        MetadataListItem - Basic
+description: A titled section of label and value rows for one record, here a deployment's environment, health status badge, version, and last deploy date.
+
+id:          InternationalizationProvider03RtlDirection
+name:        Mirror the layout for right-to-left text
+description: Toggle text direction with the `dir` prop and watch Astryx components mirror.
+
+id:   MobileNavShowcase
+name: MobileNav
+
+id:          MobileNavBasicMobileNav
+name:        MobileNav - Basic Drawer
+description: Mobile navigation drawer with sectioned nav items triggered by a menu button
+
+id:          MobileNavEndSideMobileNav
+name:        MobileNav - End Side Drawer
+description: Navigation drawer that slides in from the right side of the screen
+
+id:          MobileNavWithoutTitleMobileNav
+name:        MobileNav - Without Title
+description: Mobile navigation drawer without a title header
+
+id:          MobileNavToggleShowcase
+name:        MobileNavToggle
+description: Demonstrates MobileNavToggle as a standalone hamburger button for opening the mobile navigation drawer.
+
+id:          MobileNavToggleBasic
+name:        MobileNavToggle - Basic
+description: A nav toggle with a custom icon and accessible label instead of the default hamburger.
+
+id:          DrawerScrim
+name:        Modal or non-modal (hasScrim)
+description: The default modal drawer dims the page, traps focus, and closes on a scrim click.
+
+id:          MoreMenuShowcase
+name:        MoreMenu
+description: A basic three-dot menu with simple action items.
+
+id:          MoreMenuBottomSheet
+name:        MoreMenu - Bottom Sheet
+description: A visible overflow trigger that opens actions in a BottomSheet.
+
+id:          MoreMenuDefaultMoreMenu
+name:        MoreMenu - Default
+description: Basic three-dot overflow menu with simple text-only action items.
+
+id:          MoreMenuWithDividers
+name:        MoreMenu - With Dividers
+description: A three-dot menu with a divider separating destructive actions from safe ones.
+
+id:          MoreMenuWithSections
+name:        MoreMenu - With Sections
+description: A three-dot menu with actions organized into labeled groups.
+
+id:   MultiSelectorShowcase
+name: MultiSelector
+
+id:          MultiSelectorBottomSheet
+name:        MultiSelector - Bottom Sheet
+description: Keeps a multi-selection list open in a bottom sheet while choices are toggled.
+
+id:          MultiSelectorColumnVisibilitySelector
+name:        MultiSelector - Column Visibility
+description: Column visibility toggle with hidden label, search, select-all, and selection count.
+
+id:          MultiSelectorForm
+name:        MultiSelector - Form Composition
+description: Two multi-selectors in a form with required/optional states.
+
+id:          MultiSelectorGhostToolbar
+name:        MultiSelector - Ghost Toolbar
+description: Borderless MultiSelector variant composed with ghost buttons in a toolbar.
+
+id:          MultiSelectorSearchableMultiSelector
+name:        MultiSelector - Searchable
+description: Multi-select with search filtering and select-all.
+
+id:          MultiSelectorSectionedMultiSelector
+name:        MultiSelector - Sectioned Permissions
+description: Multi-select with options grouped into labeled sections.
+
+id:          NavHeadingMenuShowcase
+name:        NavHeadingMenu
+description: NavHeadingMenu passed as the menu prop of SideNavHeading, letting the heading act as a product switcher popover trigger.
+
+id:          NavIconShowcase
+name:        NavIcon
+description: Circular icon containers for navigation headers with accent backgrounds.
+
+id:          NavIconBasic
+name:        NavIcon - Basic
+description: Circular icon containers wrapping semantic icons.
+
+id:          NumberInputShowcase
+name:        NumberInput
+description: A number input for quantity entry.
+
+id:          NumberInputClearableNumberInput
+name:        NumberInput - Clearable
+description: Number input with a clear button, unit suffix, and min/max constraint
+
+id:          NumberInputRangeNumberInput
+name:        NumberInput - Range Constrained
+description: Number input with min/max boundaries and a helper description
+
+id:          NumberInputStatuses
+name:        NumberInput - Status Variants
+description: Number inputs showing error, warning, and success validation states
+
+id:          NumberInputWithUnits
+name:        NumberInput - With Units
+description: Number input with a percentage unit suffix and valid range
+
+id:          OutlineShowcase
+name:        Outline
+description: A document outline with the active section highlighted by the sliding indicator track.
+
+id:          OutlineControlled
+name:        Outline - Controlled
+description: Drive the active section yourself with activeId and onActiveIdChange.
+
+id:          OutlineDeepNesting
+name:        Outline - Deep Nesting
+description: Heading levels 1 through 4 map to progressively deeper indentation, so a long document with sub-sections stays scannable.
+
+id:          OutlineDensity
+name:        Outline - Density
+description: Two density variants control item padding.
+
+id:          OverflowListShowcase
+name:        OverflowList
+description: A list of buttons that collapses overflowing items into a +N indicator.
+
+id:          OverflowListOverflowBadges
+name:        OverflowList - Badge Tags
+description: Resizable row of badges that collapses into a count badge on overflow
+
+id:          OverflowListCappedToolbar
+name:        OverflowList - Capped Toolbar
+description: maxVisibleItems caps the row at three actions even when more would fit; the rest move to a dropdown
+
+id:          OverflowListCollapseFromStartList
+name:        OverflowList - Collapse From Start
+description: Overflow list that hides items from the start, keeping the latest visible
+
+id:          OverflowListOverflowDropdownActions
+name:        OverflowList - Dropdown Actions
+description: Action toolbar that collapses overflow buttons into a dropdown menu
+
+id:          OverflowListMultiRowTags
+name:        OverflowList - Multi-row Tags
+description: Tags wrap onto up to two rows with maxRows, then collapse the rest into a count badge
+
+id:          OverlayShowcase
+name:        Overlay
+description: A media card with an always-visible scrim and centered action content.
+
+id:          OverlayBottomStrip
+name:        Overlay - Bottom Strip
+description: Places compact supporting content in a bottom scrim strip without covering the entire image.
+
+id:          OverlayHoverReveal
+name:        Overlay - Hover Reveal
+description: Reveals an overlay action on hover or keyboard focus.
+
+id:          PaginationDotsCarousel
+name:        Pagination - Dots Carousel
+description: A review carousel using dot pagination to step through testimonial cards.
+
+id:          PaginationPageSize
+name:        Pagination - Page Size Selector
+description: A transactions table with pagination and a page size dropdown at the bottom.
+
+id:          PaginationVariants
+name:        Pagination - Variants
+description: Four of the six display variants stacked: dots, compact, count, and pages.
+
+id:          PaginationWithTable
+name:        Pagination - With Table
+description: Pagination below a data table with client-side page slicing.
+
+id:          SelectableCardGroupShowcase
+name:        Plan picker
+description: Three plan cards in a row, one chosen at a time.
+
+id:   PopoverShowcase
+name: Popover
+
+id:          PopoverBottomSheetAlternative
+name:        Popover - Bottom Sheet Alternative
+description: Opt-in BottomSheet alternative for compact touch surfaces where actions should use a modal presentation anchored to the bottom edge.
+
+id:          PopoverConfirmAction
+name:        Popover - Confirm Action
+description: Inline confirmation popover for destructive actions with delete and cancel buttons.
+
+id:          PopoverFilterPanel
+name:        Popover - Filter Panel
+description: Popover with checkbox filters and apply/reset actions.
+
+id:          PopoverKeyboardShortcuts
+name:        Popover - Keyboard Shortcuts
+description: Popover displaying a list of keyboard shortcuts with key and description pairs.
+
+id:          PopoverSettingsPanel
+name:        Popover - Settings Panel
+description: Popover with toggle switches for managing user preferences like notifications, dark mode, and sounds.
+
+id:          PowerSearchShowcase
+name:        PowerSearch
+description: Token-based filter bar with enum and text fields, pre-populated with sample filters.
+
+id:          PowerSearchContentSearch
+name:        PowerSearch - Content Search
+description: Power search with contentSearchFieldKey so free-text input maps to a title field automatically.
+
+id:          PowerSearchFullFeatured
+name:        PowerSearch - Full Featured
+description: Power search with multiple field types: enum, multi-select, entity, and text filters.
+
+id:          PowerSearchPresetFilters
+name:        PowerSearch - Preset Filters
+description: Power search initialized with pre-set filter tokens for status and priority.
+
+id:          PowerSearchSearchWithTable
+name:        PowerSearch - Search with Table
+description: Composition of PowerSearch with Table using usePowerSearchConfig to auto-generate config and filter data.
+
+id:          ProgressBarShowcase
+name:        ProgressBar
+description: A progress bar filled to 60%.
+
+id:          ProgressBarCustomFormat
+name:        ProgressBar - Custom Format
+description: Progress bar with a custom value label showing disk usage in GB.
+
+id:          ProgressBarIndeterminate
+name:        ProgressBar - Indeterminate
+description: Indeterminate progress bar for operations with unknown duration.
+
+id:          ProgressBarSemanticVariants
+name:        ProgressBar - Semantic Variants
+description: All semantic color variants stacked vertically.
+
+id:          ProgressBarWithValueLabel
+name:        ProgressBar - With Value Label
+description: Progress bar with its current percentage displayed.
+
+id:   RadioListShowcase
+name: RadioList
+
+id:          RadioListHorizontalLayout
+name:        RadioList - Horizontal Layout
+description: Radio list with horizontal orientation for compact selections.
+
+id:          RadioListPricingTier
+name:        RadioList - Pricing Tier
+description: Radio list with pricing info in end content for plan selection.
+
+id:          RadioListWithDescriptions
+name:        RadioList - With Descriptions
+description: Radio list with descriptions on the group and each item.
+
+id:          RadioListWithValidation
+name:        RadioList - With Validation
+description: Required radio list with an error message when nothing is selected.
+
+id:          RadioListItemShowcase
+name:        RadioListItem
+description: Radio list items with labels, descriptions, and different states including disabled.
+
+id:          RadioListItemBasic
+name:        RadioListItem - Basic
+description: Radio items with labels and descriptions inside a controlled RadioList.
+
+id:          ResizableShowcase
+name:        Resizable
+description: Horizontal resizable split with a draggable handle between two panels.
+
+id:          ResizableSidebar
+name:        Resizable - Collapsible with snap points
+description: A collapsible sidebar with snap points, driven by useResizable.
+
+id:          ScrollableAreaShowcase
+name:        ScrollableArea
+description: A fixed-height file panel that scrolls on the block axis; the heading sits inside the viewport, so it scrolls away with the content.
+
+id:          ScrollableAreaInlineRail
+name:        ScrollableArea - Inline Rail
+description: axis="inline" scrolls the same cards sideways; isFullBleed lets the rail run to the panel edges while the content padding keeps the first card aligned with the heading.
+
+id:          ScrollableAreaOverscrollChaining
+name:        ScrollableArea - Overscroll
+description: The same section, two edge policies: the default overscroll="allow" hands a gesture that reaches the end to the panel behind it, while overscroll="contain" stops it at the section edge.
+
+id:          ScrollableAreaStickyPassthrough
+name:        ScrollableArea - Sticky Passthrough
+description: A section whose content fits clips instead of scrolling, so its sticky label passes outward and pins to the panel edge.
+
+id:          ScrollableAreaStickyGroupHeaders
+name:        ScrollableArea - Sticky Section Labels
+description: A scrollable viewport is the containing block for position: sticky, so section labels pin to the top edge of the list instead of the page.
+
+id:          ScrollableAreaTwoAxisBoard
+name:        ScrollableArea - Two-Axis Board
+description: axis="both" gives the content box max-content inline sizing, so a board wider and taller than its panel scrolls on both axes from one viewport.
+
+id:          SectionWashHighlight
+name:        Section - Default with Wash
+description: A default section stacked with a full-width muted section.
+
+id:          SectionVariants
+name:        Section - Variants
+description: All three background variants stacked: section (default surface), muted, and transparent.
+
+id:          SectionWithDividers
+name:        Section - With Dividers
+description: Adjacent sections separated by bottom dividers, like a settings page.
+
+id:   SegmentedControlShowcase
+name: SegmentedControl
+
+id:          SegmentedControlDisabledItem
+name:        SegmentedControl - Disabled Item
+description: Segmented control with an individually disabled option for unavailable choices.
+
+id:          SegmentedControlFillLayout
+name:        SegmentedControl - Fill Layout
+description: Segmented control that stretches segments equally to fill the available width, useful for fixed-width containers.
+
+id:          SegmentedControlIconOnly
+name:        SegmentedControl - Icon Only
+description: Compact segmented control with hidden labels, showing only icons for space-constrained layouts.
+
+id:          SegmentedControlWithIcons
+name:        SegmentedControl - With Icons
+description: Segmented control with icon and label pairs for a view mode switcher.
+
+id:          SegmentedControlItemShowcase
+name:        SegmentedControlItem
+description: Segmented control items with text labels and icons, including a disabled item.
+
+id:          SegmentedControlItemBasic
+name:        SegmentedControlItem - Basic
+description: A row of label-only options that switches between a few views, here Board, List, and Timeline.
+
+id:          SelectableCardShowcase
+name:        SelectableCard
+description: An add-on picker where several options can be on at once: each card is a checkbox that toggles on its own, and a selected card shows an accent ring.
+
+id:          SelectableCardElevated
+name:        SelectableCard - Elevated
+description: Raised selectable cards with `elevation="low"`, each toggling on its own.
+
+id:          SelectableCardMulti
+name:        SelectableCardMulti
+description: Multi-select tag picker using color variant selectable cards with color-matched selection borders.
+
+id:   SelectorShowcase
+name: Selector
+
+id:          SelectorBottomSheet
+name:        Selector - Bottom Sheet
+description: Presents a single-selection list in a bottom sheet for compact touch interfaces.
+
+id:          SelectorClearable
+name:        Selector - Clearable
+description: Selector with a clear button to reset the selected value.
+
+id:          SelectorGhostToolbar
+name:        Selector - Ghost Toolbar
+description: Borderless Selector variant composed with ghost buttons in a toolbar.
+
+id:          SelectorWithSections
+name:        Selector - Grouped Sections
+description: Selector with options grouped into labeled sections.
+
+id:          SelectorOptionDescriptions
+name:        Selector - Option descriptions
+description: Options carry a description, so the dropdown draws a two-line row.
+
+id:          SelectorWithStatus
+name:        Selector - Validation States
+description: Selector showing error, warning, and success validation states.
+
+id:          SelectorOptionShowcase
+name:        SelectorOption
+description: Selector with custom-rendered options using SelectorOption for icons and descriptions.
+
+id:          SelectorOptionBasic
+name:        SelectorOption - Basic
+description: A selector whose options are rendered with SelectorOption, adding a secondary description below each label.
+
+id:          SelectableCardGroupShippingSpeed
+name:        Shipping speed
+description: A vertical group of full-width cards for options that need a line of detail: each speed shows its delivery time and its price.
+
+id:          InternationalizationProvider04Calendar
+name:        Show Calendar and DateInput in another calendar
+description: Set the `calendar` prop and the `Calendar` and `DateInput` inside the provider show that calendar system.
+
+id:   SideNavShowcase
+name: SideNav
+
+id:          SideNavEndContent
+name:        SideNav - End Content
+description: Side navigation items with badges, counts, and context menus as trailing content.
+
+id:          SideNavWithHeaderMenu
+name:        SideNav - Header with Menu
+description: Side navigation with an account switcher dropdown in the header for multi-account apps.
+
+id:          SideNavNestedItems
+name:        SideNav - Nested Items
+description: Side navigation with collapsible nested items for settings or hierarchical menus.
+
+id:          SideNavCollapseButtonShowcase
+name:        SideNavCollapseButton
+description: Demonstrates SideNavCollapseButton inside a collapsible SideNav.
+
+id:          SideNavCollapseButtonBasic
+name:        SideNavCollapseButton - Basic
+description: Place a collapse button in the SideNav footer to let users toggle the rail between expanded and collapsed states.
+
+id:          SideNavHeadingShowcase
+name:        SideNavHeading
+description: Demonstrates SideNavHeading with an app name, logo icon, superheading, and subheading.
+
+id:          SideNavHeadingBasic
+name:        SideNavHeading - Basic
+description: A SideNav header with an app icon and a linked title.
+
+id:          SideNavItemShowcase
+name:        SideNavItem
+description: Demonstrates SideNavItem with selected, icon, disabled, and nested states.
+
+id:          SideNavItemBasic
+name:        SideNavItem - Basic
+description: Navigation links inside a SideNav, each with a label, an icon, and an href.
+
+id:          SideNavSectionShowcase
+name:        SideNavSection
+description: Demonstrates SideNavSection with titled groups of navigation items.
+
+id:          SideNavSectionBasic
+name:        SideNavSection - Basic
+description: Group related SideNavItems under titled sections.
+
+id:          SkeletonShowcase
+name:        Skeleton
+description: A skeleton loading placeholder.
+
+id:          SkeletonCardSkeleton
+name:        Skeleton - Card Loading
+description: Card skeleton with avatar, name, and content lines.
+
+id:          SkeletonStaggeredList
+name:        Skeleton - Staggered List
+description: Staggered skeleton lines with varying widths.
+
+id:          SkeletonTableRowSkeleton
+name:        Skeleton - Table Rows
+description: Table skeleton with staggered column widths.
+
+id:          DrawerStart
+name:        Slide in from the start edge
+description: Set side="start" to open from the inline start edge: left in LTR and right in RTL.
+
+id:          SliderShowcase
+name:        Slider
+description: A slider control set to 50%.
+
+id:          SliderFormattedValue
+name:        Slider - Formatted Value
+description: Slider with custom formatting showing temperature in Fahrenheit.
+
+id:          SliderRangeSlider
+name:        Slider - Range
+description: Range slider for selecting a value range like price bounds.
+
+id:          SliderWithStatus
+name:        Slider - Validation States
+description: Sliders with error, warning, and success validation states.
+
+id:          SliderWithMarks
+name:        Slider - With Marks
+description: Slider with labeled tick marks at fixed intervals.
+
+id:          SpinnerShowcase
+name:        Spinner
+description: A large spinner indicator.
+
+id:          SpinnerOnMedia
+name:        Spinner - On Media Shade
+description: Default and onMedia shade spinners for light and dark backgrounds.
+
+id:          SpinnerSizes
+name:        Spinner - Sizes
+description: All spinner sizes displayed side by side.
+
+id:          SpinnerWithLabel
+name:        Spinner - With Label
+description: Spinners with text and rich multi-line labels.
+
+id:          StackAlignment
+name:        Stack - Alignment
+description: Buttons positioned at the start, center, and end of a row.
+
+id:          StackDirections
+name:        Stack - Directions
+description: Tokens arranged horizontally (HStack) and vertically (VStack) side by side.
+
+id:          StackFillItem
+name:        Stack - Fill Item
+description: An avatar, text, and button in a row; the text stretches to fill the available space.
+
+id:          StackItemShowcase
+name:        StackItem
+description: StackItem can be used within HStack or VStack for more granular control over individual item sizing and alignment, but is optional; stack children work without it.
+
+id:          StackItemFill
+name:        StackItem - Fill
+description: A static-width item next to one that fills the remaining space.
+
+id:          StatusDotShowcase
+name:        StatusDot
+description: Status dots in all five semantic variants.
+
+id:          StatusDotPulsing
+name:        StatusDot - Pulsing
+description: Animated pulsing dots for live, processing, and error states.
+
+id:          StatusDotStatusIndicators
+name:        StatusDot - Status Indicators
+description: Labeled status dot list for presence indicators like online, away, and offline.
+
+id:          StatusDotVariants
+name:        StatusDot - Variants
+description: All five semantic color variants displayed in a row.
+
+id:          StepShowcase
+name:        Step
+description: A single Step, with every part it can render: the indicator, the label with its optional marker and trailing endContent, and the description beneath.
+
+id:          StepContent
+name:        Step - Content Slot
+description: Children passed to a Step render below its description, indented to line up with the label rather than the indicator, and stay outside the clickable label area so buttons inside remain their own targets.
+
+id:          StepIndicator
+name:        Step - Indicator
+description: Everything the indicator prop accepts: the auto default, an always-number badge, a custom ReactNode, and none, each on its own completed Step so the prop is the only difference between them.
+
+id:          StepStates
+name:        Step - States
+description: Every state a single Step can land in, each shown as one Step in its own Stepper.
+
+id:          StepperShowcase
+name:        Stepper - Checkout Progress
+description: The default stepper: a horizontal track where every step owns an equal segment of the progress bar above its label.
+
+id:          StepperCustomContent
+name:        Stepper - Custom Content
+description: A vertical stepper where each step owns a slice of the page.
+
+id:          StepperWidthResponsiveCollapse
+name:        Stepper - Horizontal Narrow Collapsed
+description: A narrow horizontal stepper using horizontalOptions.
+
+id:          StepperIndicatorModes
+name:        Stepper - Indicator Modes
+description: The indicator prop side by side: none (the bar and label carry the progress on their own), auto (check when done, ring when current, number ahead), always-number, and a custom icon per step.
+
+id:          StepperOnTrackHorizontal
+name:        Stepper - On-Track Horizontal
+description: The on-track layout in horizontal orientation: instead of sitting beside the label, each indicator is slotted into the connector itself, so the numbered nodes read as beads on one continuous line.
+
+id:          StepperOnTrackVertical
+name:        Stepper - On-Track Vertical
+description: The on-track layout in vertical orientation: indicators sit inline on a continuous connector rail, with each label and description beside its node.
+
+id:          StepperStatus
+name:        Stepper - Validation Status
+description: Semantic status per step in a verification flow: success shows a green check, error a red glyph, accent the in-progress step.
+
+id:          SwitchShowcase
+name:        Switch
+description: A toggle switch for enabling notifications.
+
+id:          SwitchDisabled
+name:        Switch - Disabled
+description: Disabled switch with label and description for gated features.
+
+id:          SwitchSettingsPanel
+name:        Switch - Settings Panel
+description: Settings panel with spread-spaced switches in a card.
+
+id:          SwitchWithDescription
+name:        Switch - With Description
+description: Toggle with a label and supporting description text.
+
+id:          SwitchWithStatus
+name:        Switch - With Status
+description: Switches with error, warning, and success validation states.
+
+id:          SyntaxThemeShowcase
+name:        SyntaxTheme - Compact Preset
+description: A concise code block rendered with the One Dark Pro syntax preset to show how SyntaxTheme changes highlighting colors without making the page long.
+
+id:          SyntaxThemeDarkPreset
+name:        SyntaxTheme - Dark Preset
+description: Wrap a code block in SyntaxTheme to apply a dark syntax preset such as Dracula.
+
+id:          SyntaxThemeLightPreset
+name:        SyntaxTheme - Light Preset
+description: Use a light syntax preset for code examples that need to sit on light documentation surfaces.
+
+id:          TabShowcase
+name:        Tab
+description: Tab is an individual tab item within a TabList, supporting labels, icons, selected icons, and end content slots.
+
+id:          TabWithSelectedIcon
+name:        Tab - Selected Icon
+description: A tab that changes its icon when selected.
+
+id:          TableShowcase
+name:        Table
+description: Data-driven table with proportional and pixel column widths and hover highlighting.
+
+id:          TableColumnSettingsTable
+name:        Table - Column Settings
+description: Table with a column visibility picker in the toolbar.
+
+id:          TableCustomRowTable
+name:        Table - Custom Row
+description: An orders table where a small plugin renders each cancelled order as one full-width row with a message.
+
+id:          TableGridDividersTable
+name:        Table - Grid Dividers
+description: Compact table with grid dividers showing both row and column borders, suited for dense numeric data.
+
+id:          TableInCard
+name:        Table - In Card
+description: Table composed inside a card with a heading, demonstrating container bleed alignment.
+
+id:          TableInlineFilterTable
+name:        Table - Inline Filters
+description: Table with inline filter controls rendered directly below each column header.
+
+id:          TablePaginatedTable
+name:        Table - Paginated Data
+description: Paginated data table navigating through a larger dataset page by page.
+
+id:          TableFilterableTable
+name:        Table - Popover Filters
+description: Table with popover filter controls triggered by icons in column headers.
+
+id:          TableResizableTable
+name:        Table - Resizable Columns
+description: Table with draggable column resize handles.
+
+id:          TableRichCellTable
+name:        Table - Rich Cell Content
+description: Table with rich cell content using Link for emails and Badge for role labels.
+
+id:          TableSelectableTable
+name:        Table - Row Selection
+description: Table with row selection checkboxes and a select-all header checkbox.
+
+id:          TableLeadingMarkSelection
+name:        Table - Selection in the Leading Mark
+description: Selection without a checkbox column: each item shows its avatar, and the checkbox takes the avatar slot while a mouse is over it, on keyboard focus, and everywhere once anything is selected; on touch screens it always shows.
+
+id:          TableSortableTable
+name:        Table - Sortable Columns
+description: Table with sortable columns.
+
+id:          TableStripedTable
+name:        Table - Striped Rows
+description: Table with alternating row colors and hover highlighting for easy scanning.
+
+id:          TableBulkActionsTable
+name:        Table: Bulk Actions
+description: Controlled row selection with the reusable TableSelectionToolbar rendered in flow above the table.
+
+id:          TableFloatingBulkActionsTable
+name:        Table: Floating Bulk Actions
+description: The reusable TableSelectionToolbar inside a capped, self-contained scroll region for a long non-sticky table below metric cards.
+
+id:   TabListShowcase
+name: TabList
+
+id:          TabListTabsFillLayout
+name:        TabList - Fill Layout
+description: Tabs that stretch to fill the available width with a bottom divider.
+
+id:          TabListTabsWithActions
+name:        TabList - With Actions
+description: Page header pattern with tabs on the left and action buttons pushed to the right.
+
+id:          TabListTabsWithBadge
+name:        TabList - With Badge
+description: Tabs with notification badge counts rendered via endContent.
+
+id:          TabListTabsWithIcons
+name:        TabList - With Icons
+description: Tabs with leading icons alongside text labels.
+
+id:          TabListTabsWithMenu
+name:        TabList - With Overflow Menu
+description: Tab list with a dropdown menu for additional items that do not fit inline.
+
+id:          TabListTabsWithStatusDot
+name:        TabList - With Status Dot
+description: Tabs with status dot indicators rendered via endContent to show live environment health at a glance.
+
+id:          TabMenuShowcase
+name:        TabMenu
+description: TabMenu is an overflow menu within a TabList that groups additional tab options into a dropdown, showing the selected option's label as the trigger text.
+
+id:          TabMenuBasic
+name:        TabMenu - Basic
+description: An overflow menu at the end of a TabList that collects secondary tabs behind a dropdown.
+
+id:   TextShowcase
+name: Text
+
+id:          TextColors
+name:        Text - Colors
+description: Text color options (primary, secondary, accent, disabled, placeholder) applied to body text to show their intended use.
+
+id:          TextHeadingLevels
+name:        Text - Heading Levels
+description: All 6 heading levels (h1 through h6) rendered with Heading to show the full type scale.
+
+id:          TextInline
+name:        Text - Inline
+description: Mixing body and code text inline within a single line using the default inline display mode.
+
+id:          TextTruncation
+name:        Text - Truncation
+description: Single-line and multi-line text truncation with ellipsis using maxLines in a width-constrained container.
+
+id:          TextTypes
+name:        Text - Types
+description: The five body-scale text types (body, large, label, supporting, code) with their default styling from the theme, plus strikethrough and tabular numbers.
+
+id:          TextWeight
+name:        Text - Weight
+description: The 4 font weight variants (normal, medium, semibold, bold) applied to body text.
+
+id:          TextWordBreak
+name:        Text - Word Break
+description: Compares break-word and break-all word break modes on a long unbreakable string.
+
+id:          TextWrap
+name:        Text - Wrap
+description: The 4 text-wrap modes (wrap, nowrap, balance, pretty) shown in width-constrained containers.
+
+id:          TextAreaShowcase
+name:        TextArea
+description: A text area with placeholder text.
+
+id:          TextAreaCharacterCount
+name:        TextArea - Character Count
+description: A textarea with maxLength and a live character counter.
+
+id:          TextAreaWithIcon
+name:        TextArea - Icon
+description: A textarea with a leading icon that hints at the expected content, like a pencil for notes.
+
+id:          TextAreaStates
+name:        TextArea - States
+description: Required, disabled, and loading textareas side by side.
+
+id:          TextAreaValidation
+name:        TextArea - Validation
+description: All three status variants (error, warning, and success) with status messages, plus error without a message.
+
+id:   TextInputShowcase
+name: TextInput
+
+id:          FieldWithDescription
+name:        TextInput - Description
+description: Fields with helper text below the label.
+
+id:          TextInputIcon
+name:        TextInput - Icon
+description: Inputs with a leading icon that hints at the expected content.
+
+id:          FieldRequired
+name:        TextInput - Required & Optional
+description: Required and optional field indicators side by side.
+
+id:          TextInputSearch
+name:        TextInput - Search
+description: Search input with a hidden label, start icon, and clear button.
+
+id:          TextInputSizes
+name:        TextInput - Sizes
+description: Small, medium, and large inputs side by side.
+
+id:          TextInputStates
+name:        TextInput - States
+description: Error, warning, and success statuses with messages, an error without a message, and disabled and loading fields.
+
+id:          TextInputStatusVariant
+name:        TextInput - Status variant
+description: The statusVariant prop controls whether the status message is attached to the bordered input (default, overlapping directly below) or detached from it (floating below as a separate element with spacing).
+
+id:          TextInputTypes
+name:        TextInput - Types
+description: Text, password, and email types plus field-level features: tooltip, required, optional, and description.
+
+id:          FieldStatusVariants
+name:        TextInput - Validation States
+description: All three validation states: error, warning, and success.
+
+id:          ThemeApply
+name:        Theme - Apply Theme
+description: Wrap a subtree in Theme to apply a theme to every child component in that region.
+
+id:          ThemeShowcase
+name:        Theme - Distinct Themes
+description: Two visually distinct theme providers wrapping identical content to show how Theme changes the visual treatment of child components.
+
+id:          ThemeNested
+name:        Theme - Nested Theme
+description: Nested Theme providers let a local region use a different theme without affecting the rest of the page.
+
+id:          ThemeSwitcher
+name:        Theme - Switch Themes
+description: Use state to switch the theme object passed to Theme and preview a different visual treatment.
+
+id:          ThumbnailShowcase
+name:        Thumbnail
+description: A thumbnail with an image and label.
+
+id:          ThumbnailDisabled
+name:        Thumbnail - Disabled
+description: Thumbnails in the disabled state with reduced opacity.
+
+id:          ThumbnailGallery
+name:        Thumbnail - Gallery
+description: A row of clickable, removable thumbnails with labels; clicking one reports which was selected.
+
+id:          ThumbnailRemovable
+name:        Thumbnail - Removable
+description: Thumbnails with a remove button overlay.
+
+id:          ThumbnailStates
+name:        Thumbnail - States
+description: All visual states side by side: image loaded, placeholder, skeleton loading, and upload overlay.
+
+id:          TimeInputShowcase
+name:        TimeInput
+description: A time input that uses the browser/OS picker on touch by default and Astryx typed entry on fine pointers.
+
+id:          TimeInputConstrained
+name:        TimeInput - Constrained
+description: Time inputs with min/max constraints limiting selection to specific windows.
+
+id:          TimeInputFormats
+name:        TimeInput - Formats
+description: 24-hour and with-seconds formats side by side.
+
+id:          TimeInputIncrement
+name:        TimeInput - Increment
+description: Time input with a custom step increment.
+
+id:          TimeInputStates
+name:        TimeInput - States
+description: Disabled, error, warning, and success states.
+
+id:   TimerShowcase
+name: Timer
+
+id:          TimerFormats
+name:        Timer - Formats
+description: Elapsed compact units and stopwatch clock notation shown from the same start time.
+
+id:          TimerInline
+name:        Timer - Inline
+description: A Timer composed into status copy while inheriting the surrounding typography.
+
+id:          TimerTypography
+name:        Timer - Typography
+description: Timer using its Timestamp-matched default typography and an emphasized override.
+
+id:   TimestampShowcase
+name: Timestamp
+
+id:          TimestampAutoFormat
+name:        Timestamp - Auto
+description: Auto format that shows relative time for recent dates and switches to the full date for older ones.
+
+id:          TimestampColors
+name:        Timestamp - Colors
+description: Timestamp rendered in the primary, secondary, disabled, and accent colors.
+
+id:          TimestampFormats
+name:        Timestamp - Formats
+description: Absolute display formats side by side: date, date_long, date_weekday, date_time, time, and the system_* variants.
+
+id:          TimestampRelativeFormat
+name:        Timestamp - Relative
+description: Relative time labels from seconds to months ago, with hover tooltips showing the full date.
+
+id:          TimestampTimezone
+name:        Timestamp - Timezone
+description: Timestamps with the timezone abbreviation appended.
+
+id:          TimestampTooltipTimezones
+name:        Timestamp - Tooltip time zones
+description: Hover tooltips that show one instant across several time zones or formats.
+
+id:          ToastShowcase
+name:        Toast
+description: Imperative toast notifications triggered with useToast and rendered in the toast viewport.
+
+id:          ToastAction
+name:        Toast - Action
+description: Persistent toasts with a trailing button or link so the user can act on the notification, like undoing a delete or viewing a report.
+
+id:          ToastDeduplication
+name:        Toast - Deduplication
+description: Prevent duplicate toasts with uniqueID.
+
+id:          ToastDismiss
+name:        Toast - Dismiss
+description: Show a persistent toast and dismiss it programmatically using the function returned by useToast.
+
+id:          ToastStacking
+name:        Toast - Stacking
+description: Multiple toasts stacking vertically with smooth enter and exit animations.
+
+id:          ToastTypes
+name:        Toast - Types
+description: Info and error toast variants side by side.
+
+id:   ToggleButtonShowcase
+name: ToggleButton
+
+id:          ToggleButtonColor
+name:        ToggleButton - Color
+description: Toggle buttons with colored icons in the pressed state.
+
+id:          ToggleButtonGroup
+name:        ToggleButton - Group
+description: Toggle button groups in single-select and multi-select modes.
+
+id:          ToggleButtonIconSwap
+name:        ToggleButton - Icon Swap
+description: Icon-only toggle buttons that swap between outline and solid icons when pressed.
+
+id:          ToggleButtonLabel
+name:        ToggleButton - Label
+description: Toggle buttons with visible text labels that show a font weight shift on press.
+
+id:          ToggleButtonStates
+name:        ToggleButton - States
+description: Default, pressed, disabled, and loading states of a standalone toggle button.
+
+id:          ToggleButtonGroupShowcase
+name:        ToggleButtonGroup
+description: ToggleButtonGroup manages a set of ToggleButtons with single-select or multi-select behavior for options like view modes or filters.
+
+id:          ToggleButtonGroupVertical
+name:        ToggleButtonGroup - Vertical
+description: A vertically stacked ToggleButtonGroup using the vertical orientation, shown with both single-select and multi-select behavior, ideal for sidebar-style option lists and vertical toolbars.
+
+id:   TokenShowcase
+name: Token
+
+id:          TokenClickable
+name:        Token - Clickable
+description: Interactive tokens that respond to clicks.
+
+id:          TokenColors
+name:        Token - Colors
+description: All 11 color variants in default and disabled states.
+
+id:          TokenEndContent
+name:        Token - End Content
+description: Tokens with trailing content like a count badge or status indicator after the label.
+
+id:          TokenIcon
+name:        Token - Icon
+description: Tokens with a leading icon that identifies the entity type.
+
+id:          TokenRemovable
+name:        Token - Removable
+description: Tokens with a dismiss button for selections the user can undo.
+
+id:          TokenizerShowcase
+name:        Tokenizer
+description: A tokenizer with preset tags and search source.
+
+id:          TokenizerClear
+name:        Tokenizer - Clear
+description: Tokenizer with a built-in clear-all button for bulk removal of all selected tokens.
+
+id:          TokenizerCreatable
+name:        Tokenizer - Creatable
+description: Free-text tokenizer for creating custom tags and a combined create-or-search pattern.
+
+id:          TokenizerEndContent
+name:        Tokenizer - End Content
+description: Tokenizer with an action button in the end slot.
+
+id:          TokenizerIcon
+name:        Tokenizer - Icon
+description: Tokenizer with a leading search icon to visually reinforce the search behavior.
+
+id:          TokenizerMaxEntries
+name:        Tokenizer - Max Entries
+description: Tokenizer with a maximum selection limit.
+
+id:          TokenizerOverflow
+name:        Tokenizer - Overflow
+description: Tokenizer with overflow truncation when unfocused.
+
+id:          TokenizerStates
+name:        Tokenizer - States
+description: Tokenizer in disabled, error, warning, and success states.
+
+id:          ToolbarBulkActions
+name:        Toolbar - Bulk Actions
+description: A compact toolbar with the muted variant for showing bulk selection actions.
+
+id:          ToolbarCardHeader
+name:        Toolbar - Card Header
+description: A toolbar as a card header with a left-aligned title and icon actions on the right.
+
+id:          ToolbarSizes
+name:        Toolbar - Sizes
+description: Small, medium, and large toolbars stacked one above the other.
+
+id:          ToolbarWithTabs
+name:        Toolbar - Tab Navigation
+description: A toolbar with tabs in the start slot and an action button at the end.
+
+id:          ToolbarTableFilter
+name:        Toolbar - Table Filter
+description: Filter bar above a table: a search box leads the row, each field beside it is a closed trigger that doubles as its own filter chip - the bare field name unset, the whole clause once set - and the clauses fold from the end into a count as the row narrows, followed by a live result count, a clear all, and a column picker.
+
+id:          ToolbarThreeSlot
+name:        Toolbar - Three Slot
+description: A toolbar with start, center, and end content using the three-lane layout: the title stays centered, and the lanes wrap when they do not fit.
+
+id:   TooltipShowcase
+name: Tooltip
+
+id:          TooltipActionBarTooltips
+name:        Tooltip - Action Bar
+description: Tooltips on an action button bar with contextual descriptions.
+
+id:          TooltipHookUsage
+name:        Tooltip - Hook Usage
+description: The useTooltip hook wired to a custom trigger without the Tooltip wrapper: the hook supplies the ref, aria-describedby and the rendered tooltip.
+
+id:          TooltipInlineTextTooltips
+name:        Tooltip - Inline Text
+description: Tooltips on inline text terms for definitions.
+
+id:   TopNavShowcase
+name: TopNav
+
+id:          TopNavCenteredNavigation
+name:        TopNav - Centered Navigation
+description: Navigation layout with center-aligned nav items flanked by a logo heading and end actions.
+
+id:          TopNavEnterpriseDashboard
+name:        TopNav - Enterprise Dashboard
+description: Full-featured navigation bar with icon-labeled nav items, search, notifications, and a primary CTA.
+
+id:          TopNavHoverMenu
+name:        TopNav - Hover Menu
+description: Navigation bar with a hover-triggered dropdown menu showing product items with icons and descriptions.
+
+id:          TopNavMegaMenu
+name:        TopNav - Mega Menu
+description: Marketing-style navigation with a wide mega menu (up to 960px) featuring product items and a promotional featured card.
+
+id:          TopNavMultipleDropdowns
+name:        TopNav - Multiple Dropdowns
+description: Navigation bar with multiple hover-triggered dropdown menus that auto-close when switching between them.
+
+id:          TopNavWithLogo
+name:        TopNav - With Logo
+description: Navigation bar with a branded logo icon, heading link, nav items, and a profile action.
+
+id:          TopNavHeadingShowcase
+name:        TopNavHeading
+description: Demonstrates TopNavHeading with a logo and text, both as a plain display and as a clickable link.
+
+id:          TopNavHeadingBasic
+name:        TopNavHeading - Basic
+description: A product heading with a logo inside a TopNav, linked to the home page.
+
+id:          TopNavItemShowcase
+name:        TopNavItem
+description: Demonstrates TopNavItem with selected, icon, disabled, and default states.
+
+id:          TopNavItemBasic
+name:        TopNavItem - Basic
+description: Navigation links inside a TopNav with one item marked as selected.
+
+id:          TopNavMegaMenuShowcase
+name:        TopNavMegaMenu
+description: Demonstrates TopNavMegaMenu with items and a featured card in the mega menu panel.
+
+id:          TopNavMegaMenuBasic
+name:        TopNavMegaMenu - Basic
+description: A mega menu trigger inside a TopNav that opens a panel of rich link items.
+
+id:          TopNavMegaMenuFeaturedCardShowcase
+name:        TopNavMegaMenuFeaturedCard
+description: Demonstrates TopNavMegaMenuFeaturedCard with a title, description, and CTA link.
+
+id:          TopNavMegaMenuFeaturedCardBasic
+name:        TopNavMegaMenuFeaturedCard - Basic
+description: A promotional card with a title, description, and call-to-action link.
+
+id:          TopNavMegaMenuItemShowcase
+name:        TopNavMegaMenuItem
+description: Demonstrates TopNavMegaMenuItem with icons, titles, and descriptions in a two-column grid, as the mega menu panel lays them out.
+
+id:          TopNavMegaMenuItemBasic
+name:        TopNavMegaMenuItem - Basic
+description: Rich link items with an icon, title, and description.
+
+id:          TopNavMenuShowcase
+name:        TopNavMenu
+description: Demonstrates TopNavMenu with a hover-triggered dropdown containing items with icons and descriptions.
+
+id:          TopNavMenuBasic
+name:        TopNavMenu - Basic
+description: A dropdown menu inside a TopNav built from an items array with icons and descriptions.
+
+id:          TreeListVariants
+name:        Tree List - Variants
+description: The `variant` prop controls whether hierarchy guide lines are shown: `lineGuides` (default) draws connector lines between parent and child rows, while `noGuides` relies on indentation alone.
+
+id:   TreeListShowcase
+name: TreeList
+
+id:          TreeListFileTreeWithIcons
+name:        TreeList - File Tree With Icons
+description: File browser tree with folder and document icons distinguishing directories from files.
+
+id:          TreeListInteractiveSettings
+name:        TreeList - Interactive Settings
+description: Settings tree with clickable items and a documentation link.
+
+id:          TreeListMailboxTree
+name:        TreeList - Mailbox Tree
+description: Email folder tree with unread badge counts.
+
+id:          TreeListNavigationTree
+name:        TreeList - Navigation Tree
+description: Navigation tree with a selected item for the current page.
+
+id:   TypeaheadShowcase
+name: Typeahead
+
+id:          TypeaheadLimitedResults
+name:        Typeahead - Limited Results
+description: Typeahead with a capped dropdown showing at most three results.
+
+id:          TypeaheadSearchField
+name:        Typeahead - Search Field
+description: Search input with icon and suggestions on focus.
+
+id:          TypeaheadWithHelperText
+name:        Typeahead - With Helper Text
+description: Typeahead with a description below the label.
+
+id:          TypeaheadWithValidation
+name:        Typeahead - With Validation
+description: Typeahead with an error validation message.
+
+id:          TypeaheadItemShowcase
+name:        TypeaheadItem
+description: Typeahead with custom item rendering using TypeaheadItem for avatars and descriptions.
+
+id:          TypeaheadItemBasic
+name:        TypeaheadItem - Basic
+description: A typeahead whose results are rendered with TypeaheadItem, adding a secondary description below each label.
+
+id:          AnimatorPlayingCards
+name:        useAnimator - Playing cards
+description: A playing card that follows a drag: a gentle release springs it back on its release velocity, and a quick flick throws it away with momentum before the next card is dealt.
+
+id:          useAnnounceHookUsage
+name:        useAnnounce - Filter Result Count
+description: A product filter that announces its result count with useAnnounce: once typing pauses for 500 ms, a screen reader hears "3 results" or "No results".
+
+id:          AppShellMobileHookUsage
+name:        useAppShellMobile - Custom Mobile Trigger
+description: Custom mobile navigation trigger built with useAppShellMobile.
+
+id:          useCalendarConstraintsHookUsage
+name:        useCalendarConstraints - Hotel Booking Range
+description: A hotel booking range picker enforcing season min/max dates, a 7-night maximum stay once check-in is picked, and a custom rule disabling closed Mondays.
+
+id:          useCalendarDaysHookUsage
+name:        useCalendarDays - Month Grid
+description: A compact custom month view: a seven-column table built from the weeks and dayNames that useCalendarDays returns, with only as many rows as the month needs.
+
+id:          useCalendarNavigationHookUsage
+name:        useCalendarNavigation - Month Pager
+description: A calendar month pager with previous/next navigation buttons, localized month-year label, and cross-month arrow key navigation using pendingFocus.
+
+id:          useChatDictationHookUsage
+name:        useChatDictation - Voice input
+description: A composer filled by useChatDictation in the provider locale.
+
+id:          useChatPasteAsTokenHookUsage
+name:        useChatPasteAsToken - Long paste
+description: A composer whose pasteAsToken comes from useChatPasteAsToken with a threshold of 40 and a Pasted note label.
+
+id:          useClickableContainerHookUsage
+name:        useClickableContainer - Clickable Project Card
+description: A project card that useClickableContainer makes clickable anywhere: a click on the card follows its title link, while the Star button, the owner link and a text selection keep their own behavior, and Ctrl/Cmd+click or middle-click opens the project in a new tab.
+
+id:          useClipboardHookUsage
+name:        useClipboard - Share Link
+description: A share card that copies its invite link with useClipboard: the Copy button reads "Copied" while isCopied is true, a screen reader hears "Link copied", and a second press restarts the reset timer.
+
+id:          CollapsibleHookUsage
+name:        useCollapsible - Custom Disclosure
+description: Custom disclosure UI built directly with useCollapsible for headless open/close state.
+
+id:          CollapsibleSidePanelTrigger
+name:        useCollapsible - Side Panel Trigger
+description: A separate button opens a side panel: useCollapsible gives the button its click and disclosure state, and the drawer the id the button points at.
+
+id:          useCollatorHookUsage
+name:        useCollator - Locale-aware Name Sort
+description: A list of names sorted with the compare function from useCollator: accented and lowercase names land where a reader expects, and switching the provider locale to Swedish moves ├à and ├û after Z.
+
+id:          useComboboxHookUsage
+name:        useCombobox - Assign To Field
+description: An "Assign to" TextInput and a list of Item rows, with the field, listbox and option props from useCombobox spread onto them: typing filters a list of teammates, ArrowUp and ArrowDown move the active option while focus stays in the input, Enter picks it and Escape closes the list.
+
+id:          useContainerRevealHookUsage
+name:        useContainerReveal - Reveal-on-hover Row Actions
+description: File rows keep their edit/delete actions hidden at rest and reveal them on hover or keyboard focus via useContainerReveal; the actions stay mounted and in the tab order.
+
+id:          useDirectionHookUsage
+name:        useDirection - Hook Usage
+description: Demonstrates reading ambient text direction during render to draw a direction-aware canvas sparkline whose time axis runs from the logical inline start edge.
+
+id:          DragToSnapPointsCard
+name:        useDragToSnapPoints - Playing card on three places
+description: A playing card that a sideways drag moves between three places: a slow release settles on the nearest, a quick flick carries to the next, and a release moving back returns where it started.
+
+id:          useFocusTrapHookUsage
+name:        useFocusTrap - Quick Edit Panel
+description: A custom quick-edit panel, not built on Dialog, that traps focus with useFocusTrap: focusFirst moves focus to its field on open, Tab and Shift+Tab stay inside it, Escape closes it through onEscape, and closing returns focus to the Quick edit button.
+
+id:          useGridFocusHookUsage
+name:        useGridFocus - Color Swatch Grid
+description: A color swatch picker in rows of eight with one Tab stop.
+
+id:          useHotkeysHookUsage
+name:        useHotkeys - Search and Help Shortcuts
+description: Page shortcuts registered with useHotkeys: "/" focuses the search field and "?" opens the shortcut help, while typing either character in the field just types it.
+
+id:          HoverCardHookUsage
+name:        useHoverCard - Profile Preview
+description: Custom profile preview using useHoverCard with direct trigger and render control.
+
+id:          useIconHookUsage
+name:        useIcon - Status Row
+description: A custom status row that draws the semantic success, warning and error icons with useIcon.
+
+id:          useImageModeHookUsage
+name:        useImageMode - Photo Caption
+description: A photo banner with a caption over the sky.
+
+id:          useIndicatorFocusRingHookUsage
+name:        useIndicatorFocusRing - Custom Checkbox Ring
+description: Renders a custom checkbox backed by a visually hidden native input: spreads useIndicatorFocusRing focusProps onto the input container and wraps only CheckboxIndicator in the target ref so the focus ring hugs the indicator.
+
+id:          useInputContainerHookUsage
+name:        useInputContainer - Search Field Wrapper
+description: A custom search field wrapper with a leading search icon, padding and a trailing Clear button.
+
+id:          useInputStatusIconHookUsage
+name:        useInputStatusIcon - Coupon Code Status
+description: A custom bordered coupon-code input whose status affordance comes from useInputStatusIcon.
+
+id:          useInteractiveRoleHookUsage
+name:        useInteractiveRole - One Tile, Four Roles
+description: A polymorphic Tile used four ways: with an href it renders as a link, with an onClick as a button, with neither as plain content, and placed as a Popover trigger it becomes the trigger button through context - the resolution order in one place.
+
+id:          useKeyboardHintHookUsage
+name:        useKeyboardHint - Arrow-key Hint
+description: A custom five-star rating with one Tab stop calls useKeyboardHint directly: tabbing into it shows a "<- -> to navigate" hint, the first arrow press dismisses it, and tabbing back in does not show it again.
+
+id:          LayerHookUsage
+name:        useLayer - Anchored Layer
+description: Low-level anchored overlay rendered with useLayer and a custom surface.
+
+id:          LightboxHookUsage
+name:        useLightbox - Gallery Grid
+description: Photo gallery thumbnail grid using useLightbox for trigger props, keyboard navigation, and open state.
+
+id:          useLinkComponentHookUsage
+name:        useLinkComponent - Article Cards
+description: A custom Article card renders its title link with the component useLinkComponent resolves: the as prop first, then the nearest LinkProvider, then a native anchor.
+
+id:          useLinkifyHookUsage
+name:        useLinkify - Links in a Comment Thread
+description: Plain-text comments where useLinkify turns the URL and the email address into Links, and a custom pattern turns issue references like #123 into tracker links - the patterns option in action.
+
+id:          useListFocusHookUsage
+name:        useListFocus - Recent Files
+description: A "Recent files" list of buttons with keyboard navigation from useListFocus: ArrowUp and ArrowDown move between rows, Home and End jump to the first and last row, focus wraps at the ends, and only one row is in the tab order.
+
+id:          useLocaleHookUsage
+name:        useLocale - Invoice Summary
+description: An invoice summary that formats its date and amount with Intl using the locale from useLocale, so switching the provider from English to German changes "Nov 2, 2026" and "$1,234.50" to "2. Nov. 2026" and "1.234,50 $" with no second locale source.
+
+id:          useLongPressHookUsage
+name:        useLongPress - Touch & Right-Click Context Actions
+description: Pairs useLongPress with a pointer contextmenu handler and an explicit Actions button on a document card, opening a contextual action panel positioned at the touch or cursor point.
+
+id:          useMergedRefsHookUsage
+name:        useMergedRefs - AutoGrowTextArea
+description: An AutoGrowTextArea that forwards the caller's ref and also keeps its own ref to measure scrollHeight.
+
+id:          useMultiComboboxHookUsage
+name:        useMultiCombobox - Issue Labels
+description: A Labels field built on useMultiCombobox: typing filters the labels, the arrow keys move the active option while focus stays in the field, Enter or a click toggles a label and the list stays open, and selected labels show as removable tokens above the field.
+
+id:          useOutlineFromDOMHookUsage
+name:        useOutlineFromDOM - Article
+description: An article of headings and an Outline built from those headings through useOutlineFromDOM.
+
+id:          useOutlineFromMarkdownHookUsage
+name:        useOutlineFromMarkdown - Docs Article
+description: A docs-style article with an Outline next to it, built from the same Markdown string through useOutlineFromMarkdown.
+
+id:          useOverflowHookUsage
+name:        useOverflow - Editor Toolbar
+description: Resize the card: useOverflow moves the toolbar actions that do not fit into a More menu, and shows them again when the card gets wider.
+
+id:          useOverlayHookUsage
+name:        useOverlay - Product Quick View
+description: A product card that is its own overlay container: useOverlay returns the ref and props to spread on the Card and a bottom strip to render once over the image.
+
+id:          PanDraggableBox
+name:        usePanGesture - A draggable box
+description: The smallest pan example, in two forms side by side: the usePanGesture hook and the createPanGesture factory.
+
+id:          PanPlayingCard
+name:        usePanGesture - A playing card (advanced)
+description: An advanced usePanGesture example: a playing card follows a drag, settles back on a gentle release and flies off on a quick flick, while a Discard button deals the next card from the keyboard and announces it.
+
+id:          PopoverHookUsage
+name:        usePopover - Quick Actions
+description: Custom quick-actions popover using usePopover for trigger refs, ARIA attributes, and focus trapping.
+
+id:          usePowerSearchConfigHookUsage
+name:        usePowerSearchConfig - Filtered Directory Table
+description: A people directory with a PowerSearch bar over a Table: typed field definitions feed usePowerSearchConfig, returning the search config and an applyFilters helper that updates Table rows.
+
+id:          usePressFeedbackHookUsage
+name:        usePressFeedback - Pressable Card
+description: A Card made pressable with usePressFeedback: its marker and the interactionOverlayStyles backgroundImage overlay go straight on the Card, so a press darkens the card the way every Astryx pressable does; focusOutlineStyles.focusVisible gives it the shared Astryx focus ring for keyboard focus; and a click, Enter or Space flips it.
+
+id:          useScrollableAreaHookUsage
+name:        useScrollableArea - Activity Log Panel
+description: A fixed-height Activity log panel whose entries scroll up and down.
+
+id:          useScrollLockHookUsage
+name:        useScrollLock - Full-screen Mobile Menu
+description: A custom full-screen menu opened from a Menu button.
+
+id:          useScrollOverflowHookUsage
+name:        useScrollOverflow - Filter Strip Edge Fades
+description: A row of active filters that scrolls sideways.
+
+id:          CarouselSnapPaging
+name:        useSnapPaging - Onboarding Pages
+description: Onboarding cards in a Carousel with hasSnap={useSnapPaging()}: under a finger or a trackpad swipe, each flick moves one view and rests on a card's start edge.
+
+id:          useSpeechRecognitionHookUsage
+name:        useSpeechRecognition - Transcript
+description: A headless useSpeechRecognition control.
+
+id:          useStreamingTextHookUsage
+name:        useStreamingText - Streaming Response
+description: A chat-style reply card: while the response streams in bursts, useStreamingText reveals it steadily character by character; when streaming ends the full text snaps into place.
+
+id:          useSyntaxThemeHookUsage
+name:        useSyntaxTheme - Keyword color
+description: The word const painted with the keyword color from useSyntaxTheme, inside the GitHub Light syntax theme.
+
+id:          ColumnResizeHookUsage
+name:        useTableColumnResize - Draggable Columns
+description: A Table using useTableColumnResize.
+
+id:          useTableColumnSettingsStateHookUsage
+name:        useTableColumnSettingsState - Column Visibility Picker
+description: A Table toolbar with a Columns menu of checkboxes: toggling Email updates active columns, Reset restores defaults, and the config is passed directly to useTableColumnSettings.
+
+id:          ColumnsVirtualizationHookUsage
+name:        useTableColumnsVirtualization - Wide Table
+description: A Table with 121 columns: a pinned Sensor column and 120 monthly readings at fixed widths.
+
+id:          TableGroupedRowsTable
+name:        useTableGroupedRows - Collapsible Groups
+description: A table grouped into collapsible sections with useTableGroupedRows.
+
+id:          InfiniteScrollHookUsage
+name:        useTableInfiniteScroll - Load More Products
+description: A Table appends product batches automatically or through its Load more command.
+
+id:          TableRowExpansionTable
+name:        useTableRowExpansion - Order Details
+description: Orders whose chevron (or right-click) opens a full-width detail panel listing the order's line items.
+
+id:          TableRowIndexTable
+name:        useTableRowIndex - Numbered Rows
+description: A table with a prepended row-number column via useTableRowIndex.
+
+id:          TableRowStatusTable
+name:        useTableRowStatus - Semantic and Custom Markers
+description: A job table using both row-status paths: status resolves themed semantic glyphs and tones, while color stays a custom paint choice with an optional caller-selected icon or the stable dot.
+
+id:          RowsVirtualizationHookUsage
+name:        useTableRowsVirtualization - Fixed Height Rows
+description: A Table with 1,000 product rows inside a 320px-tall parent, which bounds its scroll area.
+
+id:          useTableSortableStateHookUsage
+name:        useTableSortableState - Multi-Sort Orders
+description: Orders with no sort code of their own: useTableSortableState owns the sort state, returns the sorted orders, and hands useTableSortable a ready config.
+
+id:          StickyColumnsHookUsage
+name:        useTableStickyColumns - Pinned Columns
+description: A Table using useTableStickyColumns to pin the Name column to the start edge and Status to the end edge.
+
+id:          TableTreeTable
+name:        useTableTreeData: Tree Table
+description: A file-tree table built from nested data.
+
+id:          useThemeHookUsage
+name:        useTheme - Token Values
+description: Read resolved theme token values with useTheme for non-CSS consumers like SVG charts.
+
+id:          useThemeNameHookUsage
+name:        useThemeName - Active theme
+description: The name of the theme around the caller, read with useThemeName.
+
+id:          useToastHookUsage
+name:        useToast - Settings Saved
+description: Shows a toast from the function useToast returns: a "Settings saved" confirmation with an Undo action, a uniqueID so pressing the button again replaces the toast instead of stacking another, and an error toast when the request fails.
+
+id:          useTranslatorHookUsage
+name:        useTranslator - Load More Footer
+description: A "Load more" footer under a list that gets its button label and its "Showing 3 of 9" count from the function useTranslator returns, with app message keys supplied per locale through InternationalizationProvider, so switching the provider to French changes both strings.
+
+id:          useTreeFocusHookUsage
+name:        useTreeFocus - Keyboard File Tree
+description: A custom file tree built from plain rows with tree roles.
+
+id:          useTruncationHookUsage
+name:        useTruncation - Tooltip on Cut-Off Text
+description: A narrow table column shows the full path in a Tooltip only where useTruncation reports the text is cut off; the short path shows none.
+
+id:          useTypeaheadHookUsage
+name:        useTypeahead - Type to Focus a Country
+description: A country list of buttons with useListFocus arrow keys and useTypeahead type-to-focus.
+
+id:   VisuallyHiddenShowcase
+name: VisuallyHidden
+
+id:          VisuallyHiddenLiveRegion
+name:        VisuallyHidden - Live Region
+description: useAnnounce speaks a visual-only state change to assistive technology; VisuallyHidden adds context the screen reader reads with the visible text.
+
+id:          VisuallyHiddenStructuralHeading
+name:        VisuallyHidden - Structural Heading
+description: Give a visually implicit section an accessible name so screen-reader users can navigate to it.
+
+id:          VisuallyHiddenSupplementaryContext
+name:        VisuallyHidden - Supplementary Context
+description: Stat cards whose trend arrows get screen-reader-only text, so a change like +12% is read as an increase from last month.
+
+id:          VStackShowcase
+name:        VStack
+description: Demonstrates VStack arranging items vertically with different gaps.
+
+id:          VStackBasic
+name:        VStack - Basic
+description: A heading and paragraphs stacked vertically with a consistent gap.
+
+id:          DrawerWidths
+name:        Width budget: pixels or any CSS length
+description: Compare a numeric pixel width with rem and percentage lengths.
+
+id:          DrawerHeaderWithCloseButton
+name:        With close button
+description: Pass onOpenChange to render a close button that calls it with false.
+
+id:          DrawerHeaderSubtitleEndContent
+name:        With subtitle and end content
+description: Add a subtitle under the title and put a status, such as a Badge, in endContent.
+
+Usage
+
+astryx template <id> [target-path]     Scaffold page or block
+astryx template <id> --skeleton        Layout reference
+astryx template --list --type block    List only blocks
+astryx template --list --package <pkg> List from one package
+astryx template --cdn                 CDN starter page, no build step

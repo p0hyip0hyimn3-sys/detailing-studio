@@ -1,0 +1,148 @@
+﻿package: @astryxdesign/core
+
+# Button
+
+Button triggers an action when clicked. Use it for form submissions, confirmations, navigation, or any interaction that needs a clear call to action.
+
+**Import:** `import {Button} from '@astryxdesign/core/Button';`
+
+## Anatomy
+
+| Element | Required | Description |
+|---|---|---|
+| Icon | No | A leading icon that reinforces the label, like a trash icon on a Delete button. |
+| Label | Yes | The visible text describing the action. Also used as the accessible name. |
+| End content | No | A trailing badge or icon after the label, like a notification count or dropdown arrow. |
+| Spinner | No | Replaces the icon during loading to show the action is in progress. |
+
+## Best Practices
+
+Do:
+- Reserve primary for the single most important action in the view. Use secondary or ghost for everything else based on emphasis.
+- Write labels that describe the action ("Save changes", "Delete account", "Send invite"), not vague labels like "OK" or "Click here".
+- Show a loading state for actions that take time, like saving or submitting, so the user knows it is working.
+- Always provide a label for icon-only buttons so screen readers can announce what the button does. Add a tooltip for sighted users.
+- For a dedicated icon-only button, use IconButton from '@astryxdesign/core/IconButton'. It is a separate component, not exported from '@astryxdesign/core/Button'.
+
+Don't:
+- Place more than one primary button in the same view; this dilutes the visual hierarchy.
+- Use the destructive variant without a confirmation step for irreversible actions like deleting data.
+- Use a button for navigation. If it only takes the user to another page, use a link instead. Buttons are for actions like saving, deleting, or submitting.
+- Restyle Button's `::before` (through `xstyle` or a `className` rule) and expect it to hold through a touch press: under a coarse primary pointer, while a press is on or fading, Button paints the press on that pseudo-element (`z-index: -1`, its opacity animated), so your styles merge into the press layer for that moment. At rest Button adds nothing there. Style a child element instead.
+
+## Accessibility
+
+- **Text label:** Button text must have at least 4.5:1 contrast with the button background in every state. For Hover and Pointer down, measure the final background after the overlay is applied.
+- **Essential icon or spinner arc:** An icon used instead of text must have at least 3:1 contrast with the button background. The moving spinner arc must also meet 3:1. An icon beside a visible label does not need its own check.
+- **Badge text:** Badge text inside a button must have at least 4.5:1 contrast with the Badge background. Check all 14 built-in Badge colors in Rest, Hover, and Pointer down on page and surface backgrounds. This covers 336 pairs per mode. Check custom end content separately.
+- **Visible control boundary:** The button edge needs 3:1 contrast only when users need it to see the control. A text-only button can rely on its label.
+- **Keyboard focus indicator:** The focus outline needs at least 3:1 contrast with the area around the button. Check every style. Destructive buttons use a red outline.
+- **Disabled appearance:** Disabled controls do not need to meet these contrast ratios.
+
+## Props
+
+Each prop description's first sentence; `pnpm dlx @astryxdesign/cli@0.7.23 component Button --props` prints them whole.
+
+- `label`: `string` **(required)** - Accessible label.
+- `variant`: `'primary' | 'secondary' | 'ghost' | 'destructive'` = `'secondary'` - Visual style variant.
+- `size`: `'sm' | 'md' | 'lg'` = `'md'` - Size variant.
+- `elevation`: `'none' | 'low' | 'med' | 'high'` = `'none'` - Resting shadow depth for floating buttons (e.g. a FAB).
+- `type`: `'button' | 'submit' | 'reset'` = `'button'` - HTML button type attribute.
+- `name`: `string` - HTML name attribute for form submission.
+- `value`: `string | number | readonly string[]` - HTML value attribute for form submission.
+- `form`: `string` - Associates the button with a form element by ID.
+- `isLoading`: `boolean` = `false` - Shows a loading spinner and blocks re-activation while staying focusable (aria-busy + aria-disabled, not native disabled, so keyboard focus is never dropped mid-action).
+- `isInterruptible`: `boolean` = `false` - Keep the button clickable while a clickAction is pending: the spinner and aria-busy still show, but the button is not disabled and the action is not deduped, so a re-click lands and interrupts the in-flight action with a fresh one.
+- `isDisabled`: `boolean` = `false` - Disables the button.
+- `icon`: `ReactNode` - Icon element rendered before the label text.
+- `isIconOnly`: `boolean` = `false` - When true, renders as a square icon-only button with label as aria-label.
+- `width`: `SizeValue` - Width of the button.
+- `children`: `ReactNode` - Optional override for visible text.
+- `endContent`: `ReactNode` - Trailing content rendered after the label, typically an Icon or Badge.
+- `tooltip`: `string` - Tooltip text shown on hover.
+- `onClick`: `(e: MouseEvent) => void` - Standard click handler (passed through from ButtonHTMLAttributes).
+- `clickAction`: `(e: MouseEvent) => void | Promise<void>` - Async click handler.
+- `href`: `string` - When provided, renders the button as a link element (<a> or custom link component).
+- `as`: `ComponentType` - Custom link component to use when href is provided (e.g. Next.js Link).
+- `ref`: `Ref<HTMLButtonElement>` - In link mode (with `href` and not disabled) the ref receives the link element, the anchor or the link component's element, although the type names `HTMLButtonElement`; otherwise it receives the button.
+- `target`: `string` - HTML target attribute when rendered as a link (e.g. "_blank").
+- `rel`: `string` - HTML rel attribute when rendered as a link (e.g. "noopener noreferrer").
+
+## Examples
+
+### Actions in narrow rows
+
+```tsx
+
+import {useState} from 'react';
+import {Button} from '@astryxdesign/core/Button';
+import {Card} from '@astryxdesign/core/Card';
+import {Heading} from '@astryxdesign/core/Heading';
+import {HStack} from '@astryxdesign/core/HStack';
+import {Icon} from '@astryxdesign/core/Icon';
+import {IconButton} from '@astryxdesign/core/IconButton';
+import {StackItem} from '@astryxdesign/core/Stack';
+import {TextInput} from '@astryxdesign/core/TextInput';
+import {VStack} from '@astryxdesign/core/VStack';
+
+// On a phone (or any card narrower than its actions), a labelled Button
+// shrinks with its row and truncates its label with an ellipsis instead of
+// overflowing or being clipped by the card. The full label stays the
+// accessible name. Icon-only buttons keep their square size.
+function ReviewersCard() {
+  const [emails, setEmails] = useState('');
+  return (
+    <Card maxWidth={560}>
+      <VStack gap={4}>
+        <HStack gap={2} vAlign="center">
+          <StackItem size="fill">
+            <Heading level={3} maxLines={1}>
+              Design review
+            </Heading>
+          </StackItem>
+          <Button label="Request review from the design team" size="sm" />
+          <IconButton
+            label="More review options"
+            icon={<Icon icon="moreHorizontal" />}
+            variant="ghost"
+            size="sm"
+          />
+        </HStack>
+        <TextInput
+          label="Reviewer emails"
+          placeholder="name@example.com"
+          value={emails}
+          onChange={setEmails}
+        />
+        {/* In a 320px form footer the long primary action truncates.
+            StackItem size="static" keeps the short Cancel label whole. */}
+        <HStack gap={2} hAlign="end">
+          <StackItem size="static">
+            <Button label="Cancel" variant="secondary" />
+          </StackItem>
+          <Button label="Send invitations to all 12 reviewers" variant="primary" />
+        </HStack>
+      </VStack>
+    </Card>
+  );
+}
+
+```
+
+## Theming
+
+| Component class | Preferred data attributes | Props | States |
+|---|---|---|---|
+| `astryx-button` | `data-size`, `data-variant`, `data-elevation` | primary, secondary, ghost, destructive | - |
+
+Override in defineTheme: `components: {'button': {base: {/* CSS properties */}, 'size:value': {/* variant-specific */}}}`
+
+**Themeable CSS variables** - additional properties that can be overridden in `defineTheme` component overrides.
+
+| CSS Variable | Default | Description |
+|---|---|---|
+| `--button-focus-offset` | `var(--focus-outline-offset)` | Focus ring outline offset |
+| `--button-icon-only-aspect` | `1 / 1` | Aspect ratio for icon-only buttons |
+
+Some properties are set via standard CSS in component overrides: `components: {'button': {base: {borderRadius: '...'}}}`
+

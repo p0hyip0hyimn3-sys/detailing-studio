@@ -1,0 +1,40 @@
+﻿node.exe : astryx: answered by CLI 0.7.23 with Core 0.7.23, outside a project
+At C:\Users\dothi\AppData\Roaming\npm\astryx.ps1:24 char:5
++     & "node$exe"  "$basedir/node_modules/@astryxdesign/cli/clients/cl ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (astryx: answere...tside a project:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+package: @astryxdesign/core
+
+# Calendar
+
+Calendar lets the user pick a date or date range from a month grid. Use it in booking flows, scheduling UIs, date filters, or anywhere the user needs to see surrounding dates for context.
+
+**Import:** `import { Calendar } from '@astryxdesign/core/Calendar';`
+
+## Props
+
+- `mode`: `'single' | 'range'` = `'single'` - Selection mode.
+- `value`: `ISODateString | DateRange | null` - Controlled selected value.
+- `defaultValue`: `ISODateString | DateRange` - Uncontrolled default value.
+- `onChange`: `((value: ISODateString, valueAsDate: Date) => void) | ((value: DateRange) => void)` - Selection callback.
+- `numberOfMonths`: `1 | 2` = `1` - Number of months to display.
+- `min`: `ISODateString` - Minimum selectable date.
+- `max`: `ISODateString` - Maximum selectable date.
+- `dateConstraints`: `Array<(date: Date) => boolean>` - Custom constraint functions.
+- `maxRangeSpan`: `number` - Range mode: max days a range may span, both endpoints counted (7 = a 7-day window).
+- `minRangeSpan`: `number` - Range mode: min days a range must span, both endpoints counted (2 forbids a single-day range).
+- `focusDate`: `ISODateString` - Controlled visible month.
+- `onFocusDateChange`: `(focusDate: ISODateString) => void` - Navigation callback.
+- `handleRef`: `React.Ref<CalendarHandle>` - Imperative handle for calendar navigation, including navigateTo().
+- `hasOutsideDays`: `boolean` = `true` - Show days from adjacent months.
+- `hasWeekNumbers`: `boolean` = `false` - Show ISO 8601 week numbers.
+- `hasVariableRowCount`: `boolean` = `false` - Give each month only the rows it needs.
+- `weekStartsOn`: `0 | 1 | 2 | 3 | 4 | 5 | 6 | 'sun' | 'mon' | 'tue' | 'wed' | 'thu' | 'fri' | 'sat'` = `0` - First day of week.
+- `calendar`: `'gregory' | 'iso8601' | 'buddhist' | 'roc' | 'japanese' | 'persian' | 'indian' | 'hebrew' | 'chinese' | 'dangi' | 'coptic' | 'ethiopic' | 'ethioaa' | 'islamic-civil' | 'islamic-tbla' | 'islamic-umalqura'` = `the InternationalizationProvider calendar, else gregory` - Calendar system the grid shows, such as 'persian', 'hebrew', or 'islamic-umalqura'.
+
+Each prop's whole description: `astryx component Calendar --props`
+
+Full output, with anatomy, best practices, examples and theming (classes, data attributes, CSS variables): `astryx component Calendar --detail full`
+
