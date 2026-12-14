@@ -102,26 +102,40 @@ MCP — это способ дать мне прямой доступ к Supabas
 
 ## 5. Фото для демо-студии
 
-Бесплатные, коммерческое использование разрешено, подпись не обязательна:
+Готово: 6 кадров лежат в `public/photos/` (hero, 4 работы, студия). Скачаны из
+Openverse (CC0 / StockSnap) и Wikimedia Commons, обрезаны и сжаты в WebP.
 
+Источники на будущее, если понадобится заменить:
+
+- https://openverse.org/search/image?q=car+detailing&license=cc0
 - https://unsplash.com/s/photos/car-detailing
-- https://unsplash.com/s/photos/car-polish
 - https://www.pexels.com/search/car%20detailing/
 
 Что искать: тёмный бокс, машина в пене, полировка с машинкой, отражение кузова,
 тонировка стёкол. Тёмные кадры лучше ложатся на чёрный фон.
 
-Скажите «возьми фото с Unsplash» — я сам скачаю 6–8 кадров, обрежу под нужные
-пропорции и сожму в WebP в `tenants/vibestudio/photos/`. Реальные фото работ студии
-всегда сильнее стока, но для демо сойдёт.
-
 ---
 
-## Итоговый чек-лист
+## Итоговый чек-лист (состояние на 13.12.2026)
 
-- [ ] GitHub: аккаунт создан, почта подтверждена
-- [ ] Supabase: проект `detailing-studio` создан, пароль базы сохранён
-- [ ] Supabase: URL, `anon`, `service_role` и Project Reference вписаны в `.env.local`
-- [ ] Vercel: аккаунт создан через GitHub
+- [x] GitHub: аккаунт `p0hyip0hyimn3-sys`, почта подтверждена
+- [x] GitHub: репозиторий `detailing-studio` создан, `main` запушен
+- [x] Supabase: проект `detailing` (ref `rgkukhbhrlkqrvophnmu`, eu-west-1), статус `ACTIVE_HEALTHY`
+- [x] Supabase: пароль базы задан, URL + `anon` + `service_role` в `.env.local`, живые запросы проходят
+- [x] Supabase CLI: `supabase login` (PAT `mozg-cli`) и `supabase link` выполнены
+- [x] Vercel: аккаунт через GitHub, телефон подтверждён
+- [x] Vercel: проект `detailing-studio`, прод https://detailing-studio-theta.vercel.app
+- [x] Vercel ↔ GitHub: App установлен, `vercel git connect` → Connected (автодеплой при `git push`)
+- [x] Фото: 6 WebP в `public/photos/`
 - [ ] (по желанию) MCP Supabase и Vercel авторизованы
-- [ ] (по желанию) выбраны фото
+
+### Где что лежит
+
+| Что | Значение |
+|---|---|
+| GitHub | `github.com/p0hyip0hyimn3-sys/detailing-studio` |
+| Supabase ref | `rgkukhbhrlkqrvophnmu` |
+| Прод-адрес | `https://detailing-studio-theta.vercel.app` |
+| Секреты | `.env.local` (в git не попадает) |
+
+Пароли и токены в этом файле не хранятся специально.
