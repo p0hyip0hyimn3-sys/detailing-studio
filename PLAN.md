@@ -23,8 +23,19 @@
 - [x] `BRIEF.md` — требования заказчика + уточнения
 - [x] `PLAN.md` — этот файл
 - [x] `git init` + `.gitignore`
-- [ ] первый коммит (нужны имя и почта для git)
+- [x] первый коммит (локальный git-пользователь `p0hyip0hyimn3-sys`)
+- [x] репозиторий GitHub: `p0hyip0hyimn3-sys/detailing-studio`, `main` запушен
 - [ ] строка-ссылка на `BRIEF.md` в `CLAUDE.md`
+
+## 1a. Аккаунты и деплой (готово)
+
+- [x] GitHub-аккаунт `p0hyip0hyimn3-sys`, PAT `mozg-push` (repo, workflow) — в credential store
+- [x] Supabase: проект `detailing`, ref `rgkukhbhrlkqrvophnmu`, eu-west-1, Postgres 17, `ACTIVE_HEALTHY`
+- [x] Supabase: URL, `anon`, `service_role` в `.env.local`; пароль БД задан и проверен
+- [x] `supabase login` + `supabase link` (PAT `mozg-cli`); `migration list --remote` работает
+- [x] Vercel: аккаунт `p0hyip0hyimn3-sys` (Hobby), CLI авторизован
+- [x] Vercel-проект `detailing-studio`, прод: https://detailing-studio-theta.vercel.app
+- [x] автодеплой: Vercel GitHub App установлен, `vercel git connect` → Connected
 
 ## 2. Astryx: изучение до первой страницы
 
@@ -49,6 +60,8 @@
 - [x] своя тема `src/themes/studio/` → чёрный фон, `#4690FF`, собрана и подключена
 - [x] `vite.config.ts` с `astryxStylex()`, стили `reset.css` + `astryx.css`
 - [x] роутер, TanStack Query, `AppShell`, главная из шаблона `centered-hero`, 404
+- [x] главная читает `tenant.json` и показывает `hero.webp` (без инлайн-стилей)
+- [x] демо-фото: 6 WebP в `public/photos/`
 - [x] `pnpm build` / `typecheck` / `lint` — чисто
 - [ ] PWA-манифест и service worker (`vite-plugin-pwa`)
 - [ ] Vitest + Playwright: конфиги и первый тест
